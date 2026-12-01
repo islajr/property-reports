@@ -1,5 +1,16 @@
 [
   {
+    "month": "2026-11",
+    "label": "November 2026",
+    "period": "1mo",
+    "type": "all",
+    "published": "December 1, 2026",
+    "cities": 10,
+    "neighbourhoods": 327,
+    "has_pdf": true,
+    "pdf_name": "nigerian-residential-real-estate-market-report-2026-11.pdf"
+  },
+  {
     "month": "2026-10",
     "label": "October 2026",
     "period": "1mo",
