@@ -1,0 +1,1022 @@
+market,city,neighbourhood,property_class,mean_group_median_ngn,rental_period,average_active_per_observed_week,observed_weeks,priced_weeks,report_weeks
+sales,ABUJA,Durumi,2_BED_FLAT,79000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Jahi,2_BED_FLAT,150000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Karmo,2_BED_FLAT,85000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Kubwa,2_BED_FLAT,68000000.0,not_applicable,3.8,5,5,5
+sales,ABUJA,Life Camp,2_BED_FLAT,71500000.0,not_applicable,4.0,5,5,5
+sales,ABUJA,Wuye,2_BED_FLAT,133500000.0,not_applicable,4.4,5,5,5
+sales,ABUJA,Apo,3_BED_FLAT,300000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Dawaki,3_BED_FLAT,70000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Durumi,3_BED_FLAT,145000000.0,not_applicable,4.0,5,5,5
+sales,ABUJA,Guzape,3_BED_FLAT,300000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Idu,3_BED_FLAT,140000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Jabi,3_BED_FLAT,160000000.0,not_applicable,5.0,5,5,5
+sales,ABUJA,Jahi,3_BED_FLAT,200000000.0,not_applicable,11.0,5,5,5
+sales,ABUJA,Karmo,3_BED_FLAT,120000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Katampe,3_BED_FLAT,158844800.0,not_applicable,16.6,5,5,5
+sales,ABUJA,Kubwa,3_BED_FLAT,100000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Life Camp,3_BED_FLAT,128000000.0,not_applicable,6.2,5,5,5
+sales,ABUJA,Lugbe,3_BED_FLAT,64500000.0,not_applicable,4.0,5,5,5
+sales,ABUJA,Maitama,3_BED_FLAT,750000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Wuye,3_BED_FLAT,157500000.0,not_applicable,12.0,5,5,5
+sales,ABUJA,Apo,4_PLUS_BED_FLAT,225000000.0,not_applicable,6.0,5,5,5
+sales,ABUJA,Asokoro,4_PLUS_BED_FLAT,1550000000.0,not_applicable,4.0,5,5,5
+sales,ABUJA,Guzape,4_PLUS_BED_FLAT,475000000.0,not_applicable,8.0,5,5,5
+sales,ABUJA,Gwarinpa,4_PLUS_BED_FLAT,275000000.0,not_applicable,4.8,5,5,5
+sales,ABUJA,Jahi,4_PLUS_BED_FLAT,330000000.0,not_applicable,5.0,5,5,5
+sales,ABUJA,Kado,4_PLUS_BED_FLAT,650000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Karsana,4_PLUS_BED_FLAT,580000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Life Camp,4_PLUS_BED_FLAT,230000000.0,not_applicable,7.0,5,5,5
+sales,ABUJA,Lugbe,4_PLUS_BED_FLAT,180000000.0,not_applicable,9.0,5,5,5
+sales,ABUJA,Maitama,4_PLUS_BED_FLAT,1500000000.0,not_applicable,4.0,5,5,5
+sales,ABUJA,Utako,4_PLUS_BED_FLAT,550000000.0,not_applicable,4.0,5,5,5
+sales,ABUJA,Wuye,4_PLUS_BED_FLAT,665000000.0,not_applicable,8.0,5,5,5
+sales,ABUJA,Apo,BUNGALOW,120000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Gwarinpa,BUNGALOW,250000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Kurudu,BUNGALOW,6500000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Lokogoma,BUNGALOW,100000000.0,not_applicable,8.8,5,5,5
+sales,ABUJA,Lugbe,BUNGALOW,63500000.0,not_applicable,32.0,5,5,5
+sales,ABUJA,Lugbe,COMMERCIAL_OFFICE_RETAIL,56000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Apo,DETACHED_HOUSE,596000000.0,not_applicable,16.6,5,5,5
+sales,ABUJA,Asokoro,DETACHED_HOUSE,1900000000.0,not_applicable,25.0,5,5,5
+sales,ABUJA,Central Business District,DETACHED_HOUSE,5700000.0,not_applicable,5.0,5,5,5
+sales,ABUJA,Gaduwa,DETACHED_HOUSE,305000000.0,not_applicable,6.0,5,5,5
+sales,ABUJA,Galadimawa,DETACHED_HOUSE,480000000.0,not_applicable,7.0,5,5,5
+sales,ABUJA,Guzape,DETACHED_HOUSE,850000000.0,not_applicable,36.6,5,5,5
+sales,ABUJA,Gwarimpa,DETACHED_HOUSE,600000000.0,not_applicable,9.0,5,5,5
+sales,ABUJA,Gwarinpa,DETACHED_HOUSE,560000000.0,not_applicable,16.6,5,5,5
+sales,ABUJA,Idu,DETACHED_HOUSE,380000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Jahi,DETACHED_HOUSE,500000000.0,not_applicable,9.0,5,5,5
+sales,ABUJA,Kado,DETACHED_HOUSE,710000000.0,not_applicable,4.6,5,5,5
+sales,ABUJA,Karsana,DETACHED_HOUSE,500000000.0,not_applicable,5.0,5,5,5
+sales,ABUJA,Katampe,DETACHED_HOUSE,830000000.0,not_applicable,32.2,5,5,5
+sales,ABUJA,Kubwa,DETACHED_HOUSE,254000000.0,not_applicable,6.8,5,5,5
+sales,ABUJA,Life Camp,DETACHED_HOUSE,380000000.0,not_applicable,9.0,5,5,5
+sales,ABUJA,Lokogoma,DETACHED_HOUSE,410000000.0,not_applicable,8.0,5,5,5
+sales,ABUJA,Lugbe,DETACHED_HOUSE,185000000.0,not_applicable,38.0,5,5,5
+sales,ABUJA,Mabushi,DETACHED_HOUSE,490000000.0,not_applicable,4.0,5,5,5
+sales,ABUJA,Maitama,DETACHED_HOUSE,2925000000.0,not_applicable,23.2,5,5,5
+sales,ABUJA,Wuse,DETACHED_HOUSE,1100000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Wuse 2,DETACHED_HOUSE,2000000000.0,not_applicable,4.0,5,5,5
+sales,ABUJA,Wuye,DETACHED_HOUSE,1260000000.0,not_applicable,7.8,5,5,5
+sales,ABUJA,Idu,LAND_COMMERCIAL,18400000000.0,not_applicable,3.8,5,5,5
+sales,ABUJA,Kado,LAND_COMMERCIAL,8800000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Lugbe,LAND_COMMERCIAL,1000000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Wuye,LAND_COMMERCIAL,2133085937.5,not_applicable,4.0,5,5,5
+sales,ABUJA,Apo,LAND_RESIDENTIAL,130000000.0,not_applicable,22.8,5,5,5
+sales,ABUJA,Asokoro,LAND_RESIDENTIAL,391000000.0,not_applicable,21.4,5,5,5
+sales,ABUJA,Dawaki,LAND_RESIDENTIAL,75000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Durumi,LAND_RESIDENTIAL,525000000.0,not_applicable,4.0,5,5,5
+sales,ABUJA,Gaduwa,LAND_RESIDENTIAL,240000000.0,not_applicable,4.0,5,5,5
+sales,ABUJA,Galadimawa,LAND_RESIDENTIAL,80000000.0,not_applicable,7.4,5,5,5
+sales,ABUJA,Games Village,LAND_RESIDENTIAL,2250000000.0,not_applicable,4.0,5,5,5
+sales,ABUJA,Guzape,LAND_RESIDENTIAL,850000000.0,not_applicable,19.8,5,5,5
+sales,ABUJA,Gwagwalada,LAND_RESIDENTIAL,31600000.0,not_applicable,6.6,5,5,5
+sales,ABUJA,Gwarinpa,LAND_RESIDENTIAL,332000000.0,not_applicable,6.6,5,5,5
+sales,ABUJA,Idu,LAND_RESIDENTIAL,31124000.0,not_applicable,26.6,5,5,5
+sales,ABUJA,Jabi,LAND_RESIDENTIAL,1570000000.0,not_applicable,6.4,5,5,5
+sales,ABUJA,Jahi,LAND_RESIDENTIAL,805000000.0,not_applicable,6.4,5,5,5
+sales,ABUJA,Kabusa,LAND_RESIDENTIAL,16250000.0,not_applicable,10.0,5,5,5
+sales,ABUJA,Kado,LAND_RESIDENTIAL,700000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Karsana,LAND_RESIDENTIAL,65000000.0,not_applicable,12.2,5,5,5
+sales,ABUJA,Katampe,LAND_RESIDENTIAL,960000000.0,not_applicable,21.2,5,5,5
+sales,ABUJA,Kubwa,LAND_RESIDENTIAL,37000000.0,not_applicable,27.0,5,5,5
+sales,ABUJA,Kuje,LAND_RESIDENTIAL,5000000.0,not_applicable,9.0,5,5,5
+sales,ABUJA,Kurudu,LAND_RESIDENTIAL,26000000.0,not_applicable,4.0,5,5,5
+sales,ABUJA,Life Camp,LAND_RESIDENTIAL,360000000.0,not_applicable,4.6,5,5,5
+sales,ABUJA,Lokogoma,LAND_RESIDENTIAL,110000000.0,not_applicable,4.0,5,5,5
+sales,ABUJA,Lugbe,LAND_RESIDENTIAL,30000000.0,not_applicable,17.0,5,5,5
+sales,ABUJA,Mabushi,LAND_RESIDENTIAL,424500000.0,not_applicable,4.0,5,5,5
+sales,ABUJA,Maitama,LAND_RESIDENTIAL,3150000000.0,not_applicable,8.4,5,5,5
+sales,ABUJA,Mpape,LAND_RESIDENTIAL,12500000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Wuse,LAND_RESIDENTIAL,3360000000.0,not_applicable,3.8,5,5,5
+sales,ABUJA,Wuse 2,LAND_RESIDENTIAL,2000000000.0,not_applicable,4.0,5,5,5
+sales,ABUJA,Wuye,LAND_RESIDENTIAL,1720000000.0,not_applicable,6.4,5,5,5
+sales,ABUJA,Apo,SEMI_DETACHED_HOUSE,230000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Guzape,SEMI_DETACHED_HOUSE,600000000.0,not_applicable,6.0,5,5,5
+sales,ABUJA,Katampe,SEMI_DETACHED_HOUSE,390000000.0,not_applicable,4.0,5,5,5
+sales,ABUJA,Kubwa,SEMI_DETACHED_HOUSE,132400000.0,not_applicable,3.8,5,5,5
+sales,ABUJA,Life Camp,SEMI_DETACHED_HOUSE,207000000.0,not_applicable,5.4,5,5,5
+sales,ABUJA,Lokogoma,SEMI_DETACHED_HOUSE,150000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Lugbe,SEMI_DETACHED_HOUSE,156000000.0,not_applicable,5.4,5,5,5
+sales,ABUJA,Asokoro,TERRACED_HOUSE,800000000.0,not_applicable,8.0,5,5,5
+sales,ABUJA,Dawaki,TERRACED_HOUSE,245000000.0,not_applicable,3.4,5,5,5
+sales,ABUJA,Durumi,TERRACED_HOUSE,250000000.0,not_applicable,3.8,5,5,5
+sales,ABUJA,Gaduwa,TERRACED_HOUSE,212000000.0,not_applicable,5.8,5,5,5
+sales,ABUJA,Galadimawa,TERRACED_HOUSE,233000000.0,not_applicable,3.8,5,5,5
+sales,ABUJA,Guzape,TERRACED_HOUSE,392002999.7,not_applicable,18.4,5,5,5
+sales,ABUJA,Gwarinpa,TERRACED_HOUSE,195000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Idu,TERRACED_HOUSE,150000000.0,not_applicable,5.0,5,5,5
+sales,ABUJA,Jabi,TERRACED_HOUSE,480000000.0,not_applicable,4.0,5,5,5
+sales,ABUJA,Jahi,TERRACED_HOUSE,400000000.0,not_applicable,16.2,5,5,5
+sales,ABUJA,Kabusa,TERRACED_HOUSE,90000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Kado,TERRACED_HOUSE,423000000.0,not_applicable,5.6,5,5,5
+sales,ABUJA,Karsana,TERRACED_HOUSE,80000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Katampe,TERRACED_HOUSE,313500000.0,not_applicable,14.8,5,5,5
+sales,ABUJA,Life Camp,TERRACED_HOUSE,219000000.0,not_applicable,13.2,5,5,5
+sales,ABUJA,Lugbe,TERRACED_HOUSE,91000000.0,not_applicable,9.8,5,5,5
+sales,ABUJA,Mabushi,TERRACED_HOUSE,349999999.5,not_applicable,6.0,5,5,5
+sales,ABUJA,Maitama,TERRACED_HOUSE,765000000.0,not_applicable,6.0,5,5,5
+sales,ABUJA,Wuse,TERRACED_HOUSE,620000000.0,not_applicable,3.0,5,5,5
+sales,ABUJA,Wuye,TERRACED_HOUSE,420000000.0,not_applicable,3.0,5,5,5
+sales,EDO,Benin City,3_BED_FLAT,85000000.0,not_applicable,3.0,5,5,5
+sales,EDO,Benin,BUNGALOW,80000000.0,not_applicable,3.0,5,5,5
+sales,EDO,Benin City,BUNGALOW,70000000.0,not_applicable,5.0,5,5,5
+sales,EDO,Sapele Road,BUNGALOW,150000000.0,not_applicable,3.0,5,5,5
+sales,EDO,Benin City,DETACHED_HOUSE,180000000.0,not_applicable,3.0,5,5,5
+sales,EDO,Asaba,LAND_RESIDENTIAL,14500000.0,not_applicable,19.0,5,5,5
+sales,EDO,Benin,LAND_RESIDENTIAL,45000000.0,not_applicable,5.0,5,5,5
+sales,EDO,Benin City,LAND_RESIDENTIAL,7500000.0,not_applicable,3.0,5,5,5
+sales,ENUGU,Enugu,BUNGALOW,130000000.0,not_applicable,7.0,5,5,5
+sales,ENUGU,Enugu,DETACHED_HOUSE,220000000.0,not_applicable,19.0,5,5,5
+sales,ENUGU,Enugu,LAND_RESIDENTIAL,16000000.0,not_applicable,10.2,5,5,5
+sales,ENUGU,Enugu,TERRACED_HOUSE,220000000.0,not_applicable,6.0,5,5,5
+sales,IBADAN,Ibadan,1_BED_FLAT,30000000.0,not_applicable,3.0,5,5,5
+sales,IBADAN,Ibadan,2_BED_FLAT,69000000.0,not_applicable,20.6,5,5,5
+sales,IBADAN,Ibadan,3_BED_FLAT,100000000.0,not_applicable,23.0,5,5,5
+sales,IBADAN,Ibadan,4_PLUS_BED_FLAT,280500000.0,not_applicable,37.8,5,5,5
+sales,IBADAN,Oluyole,4_PLUS_BED_FLAT,100000000.0,not_applicable,5.0,5,5,5
+sales,IBADAN,Ibadan,BLOCK_OF_FLATS,62500000.0,not_applicable,6.0,5,5,5
+sales,IBADAN,Ibadan,BUNGALOW,57000000.0,not_applicable,64.4,5,5,5
+sales,IBADAN,Jericho,BUNGALOW,95000000.0,not_applicable,3.0,5,5,5
+sales,IBADAN,Ibadan,COMMERCIAL_HOSPITALITY,250000000.0,not_applicable,5.0,5,5,5
+sales,IBADAN,Ibadan,COMMERCIAL_INDUSTRIAL,86500000.0,not_applicable,4.0,5,5,5
+sales,IBADAN,Ibadan,COMMERCIAL_OFFICE_RETAIL,195000000.0,not_applicable,18.2,5,5,5
+sales,IBADAN,Ibadan,DETACHED_HOUSE,250000000.0,not_applicable,84.2,5,5,5
+sales,IBADAN,Jericho,DETACHED_HOUSE,210000000.0,not_applicable,8.0,5,5,5
+sales,IBADAN,Oluyole,DETACHED_HOUSE,277500000.0,not_applicable,20.0,5,5,5
+sales,IBADAN,Ibadan,LAND_COMMERCIAL,245000000.0,not_applicable,16.6,5,5,5
+sales,IBADAN,Ibadan,LAND_RESIDENTIAL,62000000.0,not_applicable,150.4,5,5,5
+sales,IBADAN,Jericho,LAND_RESIDENTIAL,78000000.0,not_applicable,12.0,5,5,5
+sales,IBADAN,Oluyole,LAND_RESIDENTIAL,45000000.0,not_applicable,11.8,5,5,5
+sales,IBADAN,Rayfield,LAND_RESIDENTIAL,60000000.0,not_applicable,3.0,5,5,5
+sales,IBADAN,Ring Road,LAND_RESIDENTIAL,42000000.0,not_applicable,4.8,5,5,5
+sales,IBADAN,Ibadan,SEMI_DETACHED_HOUSE,201000000.0,not_applicable,8.4,5,5,5
+sales,IBADAN,Ibadan,TERRACED_HOUSE,216000000.0,not_applicable,14.2,5,5,5
+sales,IBADAN,Oluyole,TERRACED_HOUSE,185000000.0,not_applicable,3.0,5,5,5
+sales,IMO,Owerri,4_PLUS_BED_FLAT,195000000.0,not_applicable,3.0,5,5,5
+sales,IMO,Owerri,BUNGALOW,60000000.0,not_applicable,4.0,5,5,5
+sales,IMO,Ngor Okpala,LAND_RESIDENTIAL,4400000.0,not_applicable,6.0,5,5,5
+sales,IMO,Ohaji,LAND_RESIDENTIAL,4500000.0,not_applicable,3.0,5,5,5
+sales,IMO,Owerri,LAND_RESIDENTIAL,40000000.0,not_applicable,21.0,5,5,5
+sales,LAGOS,Abraham Adesanya,1_BED_FLAT,57500000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Ajah,1_BED_FLAT,60000000.0,not_applicable,7.0,5,5,5
+sales,LAGOS,Akoka,1_BED_FLAT,80000000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Alimosho,1_BED_FLAT,65000000.0,not_applicable,7.0,5,5,5
+sales,LAGOS,Ikate,1_BED_FLAT,165000000.0,not_applicable,10.0,5,5,5
+sales,LAGOS,Ikeja,1_BED_FLAT,83710000.0,not_applicable,3.6,5,5,5
+sales,LAGOS,Ikorodu,1_BED_FLAT,55000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Ikoyi,1_BED_FLAT,300000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Lekki,1_BED_FLAT,82000000.0,not_applicable,10.0,5,5,5
+sales,LAGOS,Lekki Phase 1,1_BED_FLAT,178000000.0,not_applicable,28.2,5,5,5
+sales,LAGOS,Ologolo,1_BED_FLAT,81500000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Shomolu,1_BED_FLAT,16000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Surulere,1_BED_FLAT,60000000.0,not_applicable,16.0,5,5,5
+sales,LAGOS,Victoria Island,1_BED_FLAT,199200000.0,not_applicable,17.8,5,5,5
+sales,LAGOS,Yaba,1_BED_FLAT,28500000.0,not_applicable,10.0,5,5,5
+sales,LAGOS,Abijo,2_BED_FLAT,72500000.0,not_applicable,14.0,5,5,5
+sales,LAGOS,Abraham Adesanya,2_BED_FLAT,98000000.0,not_applicable,9.0,5,5,5
+sales,LAGOS,Abule Egba,2_BED_FLAT,75000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Ago Palace,2_BED_FLAT,67500000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Agungi,2_BED_FLAT,130000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Ajah,2_BED_FLAT,102000000.0,not_applicable,12.4,5,5,5
+sales,LAGOS,Alimosho,2_BED_FLAT,80000000.0,not_applicable,7.0,5,5,5
+sales,LAGOS,Allen Avenue,2_BED_FLAT,200000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Alpha Beach,2_BED_FLAT,110000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Amuwo Odofin,2_BED_FLAT,480000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Banana Island,2_BED_FLAT,300000000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Elegushi,2_BED_FLAT,190000000.0,not_applicable,31.6,5,5,5
+sales,LAGOS,Freedom Way,2_BED_FLAT,250000000.0,not_applicable,9.4,5,5,5
+sales,LAGOS,Gbagada,2_BED_FLAT,87500000.0,not_applicable,8.0,5,5,5
+sales,LAGOS,Ibeju-Lekki,2_BED_FLAT,75000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Igbo Efon,2_BED_FLAT,118000000.0,not_applicable,3.8,5,5,5
+sales,LAGOS,Ikate,2_BED_FLAT,200000000.0,not_applicable,96.8,5,5,5
+sales,LAGOS,Ikeja,2_BED_FLAT,152400000.0,not_applicable,13.8,5,5,5
+sales,LAGOS,Ikeja GRA,2_BED_FLAT,335000000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Ikorodu,2_BED_FLAT,44000000.0,not_applicable,5.4,5,5,5
+sales,LAGOS,Ikota,2_BED_FLAT,121000000.0,not_applicable,9.0,5,5,5
+sales,LAGOS,Ikotun,2_BED_FLAT,160000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Ikoyi,2_BED_FLAT,410000000.0,not_applicable,23.0,5,5,5
+sales,LAGOS,Ilasan,2_BED_FLAT,165000000.0,not_applicable,13.6,5,5,5
+sales,LAGOS,Ipaja,2_BED_FLAT,65000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Jakande,2_BED_FLAT,23500000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Lagos Business School,2_BED_FLAT,85000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Lekki,2_BED_FLAT,148500000.0,not_applicable,35.2,5,5,5
+sales,LAGOS,Lekki Phase 1,2_BED_FLAT,286000000.0,not_applicable,210.2,5,5,5
+sales,LAGOS,Lekki Phase 2,2_BED_FLAT,90000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Magodo,2_BED_FLAT,127500000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Maryland,2_BED_FLAT,265000000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Nicon Town,2_BED_FLAT,180000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Ogba,2_BED_FLAT,99500000.0,not_applicable,4.8,5,5,5
+sales,LAGOS,Ogudu,2_BED_FLAT,114000000.0,not_applicable,3.6,5,5,5
+sales,LAGOS,Ologolo,2_BED_FLAT,130000000.0,not_applicable,20.0,5,5,5
+sales,LAGOS,Omole Phase 2,2_BED_FLAT,230000000.0,not_applicable,3.4,5,5,5
+sales,LAGOS,Orchid,2_BED_FLAT,100000000.0,not_applicable,7.0,5,5,5
+sales,LAGOS,Oregun,2_BED_FLAT,140000000.0,not_applicable,7.0,5,5,5
+sales,LAGOS,Osapa,2_BED_FLAT,180000000.0,not_applicable,8.8,5,5,5
+sales,LAGOS,Osapa London,2_BED_FLAT,172000000.0,not_applicable,9.4,5,5,5
+sales,LAGOS,Sangotedo,2_BED_FLAT,81700000.0,not_applicable,12.0,5,5,5
+sales,LAGOS,Shomolu,2_BED_FLAT,6500000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Surulere,2_BED_FLAT,110000000.0,not_applicable,18.0,5,5,5
+sales,LAGOS,Victoria Island,2_BED_FLAT,462000000.0,not_applicable,74.0,5,5,5
+sales,LAGOS,Yaba,2_BED_FLAT,200000000.0,not_applicable,23.0,5,5,5
+sales,LAGOS,Abijo,3_BED_FLAT,70000000.0,not_applicable,9.0,5,5,5
+sales,LAGOS,Abraham Adesanya,3_BED_FLAT,107500000.0,not_applicable,12.0,5,5,5
+sales,LAGOS,Abule Egba,3_BED_FLAT,90000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Agungi,3_BED_FLAT,185000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Ajah,3_BED_FLAT,116000000.0,not_applicable,5.8,5,5,5
+sales,LAGOS,Akoka,3_BED_FLAT,150000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Alapere,3_BED_FLAT,140000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Alimosho,3_BED_FLAT,160000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Allen Avenue,3_BED_FLAT,280000000.0,not_applicable,9.4,5,5,5
+sales,LAGOS,Banana Island,3_BED_FLAT,875000000.0,not_applicable,36.0,5,5,5
+sales,LAGOS,Elegushi,3_BED_FLAT,278000000.0,not_applicable,14.8,5,5,5
+sales,LAGOS,Freedom Way,3_BED_FLAT,300000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Gbagada,3_BED_FLAT,160000000.0,not_applicable,40.0,5,5,5
+sales,LAGOS,Ibeju-Lekki,3_BED_FLAT,132000000.0,not_applicable,11.0,5,5,5
+sales,LAGOS,Ikate,3_BED_FLAT,242500000.0,not_applicable,50.8,5,5,5
+sales,LAGOS,Ikeja,3_BED_FLAT,250000000.0,not_applicable,28.0,5,5,5
+sales,LAGOS,Ikeja GRA,3_BED_FLAT,445000000.0,not_applicable,34.0,5,5,5
+sales,LAGOS,Ikorodu,3_BED_FLAT,25000000.0,not_applicable,11.0,5,5,5
+sales,LAGOS,Ikota,3_BED_FLAT,117500000.0,not_applicable,18.4,5,5,5
+sales,LAGOS,Ikotun,3_BED_FLAT,135000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Ikoyi,3_BED_FLAT,656000000.0,not_applicable,73.8,5,5,5
+sales,LAGOS,Ilasan,3_BED_FLAT,250000000.0,not_applicable,5.6,5,5,5
+sales,LAGOS,Ipaja,3_BED_FLAT,125500000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Isheri North,3_BED_FLAT,100000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Lagos Business School,3_BED_FLAT,122500000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Lekki,3_BED_FLAT,155000000.0,not_applicable,26.0,5,5,5
+sales,LAGOS,Lekki Phase 1,3_BED_FLAT,380000000.0,not_applicable,128.6,5,5,5
+sales,LAGOS,Magodo,3_BED_FLAT,240000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Maryland,3_BED_FLAT,266000000.0,not_applicable,13.8,5,5,5
+sales,LAGOS,Ogba,3_BED_FLAT,249000000.0,not_applicable,6.4,5,5,5
+sales,LAGOS,Orchid,3_BED_FLAT,164000000.0,not_applicable,6.6,5,5,5
+sales,LAGOS,Oregun,3_BED_FLAT,170000000.0,not_applicable,7.0,5,5,5
+sales,LAGOS,Osapa,3_BED_FLAT,190000000.0,not_applicable,7.0,5,5,5
+sales,LAGOS,Osapa London,3_BED_FLAT,250000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Sangotedo,3_BED_FLAT,120000000.0,not_applicable,23.2,5,5,5
+sales,LAGOS,Shomolu,3_BED_FLAT,300000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Surulere,3_BED_FLAT,170000000.0,not_applicable,14.0,5,5,5
+sales,LAGOS,Victoria Island,3_BED_FLAT,566000000.0,not_applicable,70.8,5,5,5
+sales,LAGOS,Yaba,3_BED_FLAT,179000000.0,not_applicable,18.8,5,5,5
+sales,LAGOS,Abraham Adesanya,4_PLUS_BED_FLAT,214000000.0,not_applicable,6.6,5,5,5
+sales,LAGOS,Agege,4_PLUS_BED_FLAT,252500000.0,not_applicable,6.8,5,5,5
+sales,LAGOS,Ajah,4_PLUS_BED_FLAT,650000000.0,not_applicable,8.0,5,5,5
+sales,LAGOS,Alimosho,4_PLUS_BED_FLAT,225000000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Amuwo Odofin,4_PLUS_BED_FLAT,330000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Banana Island,4_PLUS_BED_FLAT,1570000000.0,not_applicable,29.2,5,5,5
+sales,LAGOS,Elegushi,4_PLUS_BED_FLAT,350000000.0,not_applicable,7.0,5,5,5
+sales,LAGOS,Ibeju-Lekki,4_PLUS_BED_FLAT,249000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Ikate,4_PLUS_BED_FLAT,400000000.0,not_applicable,9.8,5,5,5
+sales,LAGOS,Ikeja,4_PLUS_BED_FLAT,380000000.0,not_applicable,25.8,5,5,5
+sales,LAGOS,Ikeja GRA,4_PLUS_BED_FLAT,790000000.0,not_applicable,14.2,5,5,5
+sales,LAGOS,Ikorodu,4_PLUS_BED_FLAT,55000000.0,not_applicable,10.0,5,5,5
+sales,LAGOS,Ikota,4_PLUS_BED_FLAT,336000000.0,not_applicable,29.0,5,5,5
+sales,LAGOS,Ikoyi,4_PLUS_BED_FLAT,1770000000.0,not_applicable,77.8,5,5,5
+sales,LAGOS,Ipaja,4_PLUS_BED_FLAT,125000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Lekki,4_PLUS_BED_FLAT,380000000.0,not_applicable,28.0,5,5,5
+sales,LAGOS,Lekki Phase 1,4_PLUS_BED_FLAT,565000000.0,not_applicable,39.6,5,5,5
+sales,LAGOS,Lekki Phase 2,4_PLUS_BED_FLAT,560000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Magodo,4_PLUS_BED_FLAT,516000000.0,not_applicable,11.4,5,5,5
+sales,LAGOS,Maryland,4_PLUS_BED_FLAT,450000000.0,not_applicable,11.0,5,5,5
+sales,LAGOS,Ogba,4_PLUS_BED_FLAT,248000000.0,not_applicable,3.4,5,5,5
+sales,LAGOS,Ogudu,4_PLUS_BED_FLAT,440000000.0,not_applicable,9.8,5,5,5
+sales,LAGOS,Ologolo,4_PLUS_BED_FLAT,250000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Omole Phase 1,4_PLUS_BED_FLAT,520000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Omole Phase 2,4_PLUS_BED_FLAT,598000000.0,not_applicable,4.4,5,5,5
+sales,LAGOS,Orchid,4_PLUS_BED_FLAT,340000000.0,not_applicable,16.0,5,5,5
+sales,LAGOS,Osapa,4_PLUS_BED_FLAT,450000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Osapa London,4_PLUS_BED_FLAT,1630000000.0,not_applicable,3.8,5,5,5
+sales,LAGOS,Sangotedo,4_PLUS_BED_FLAT,310000000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Shomolu,4_PLUS_BED_FLAT,275000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Surulere,4_PLUS_BED_FLAT,304000000.0,not_applicable,7.8,5,5,5
+sales,LAGOS,Thomas Estate,4_PLUS_BED_FLAT,230000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Victoria Garden City,4_PLUS_BED_FLAT,450000000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Victoria Island,4_PLUS_BED_FLAT,755000000.0,not_applicable,30.8,5,5,5
+sales,LAGOS,Yaba,4_PLUS_BED_FLAT,250000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Abule Egba,BLOCK_OF_FLATS,70000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Alapere,BLOCK_OF_FLATS,165000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Elegushi,BLOCK_OF_FLATS,250000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Gbagada,BLOCK_OF_FLATS,400000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Ikeja,BLOCK_OF_FLATS,410000000.0,not_applicable,3.8,5,5,5
+sales,LAGOS,Ikorodu,BLOCK_OF_FLATS,50000000.0,not_applicable,6.4,5,5,5
+sales,LAGOS,Ikotun,BLOCK_OF_FLATS,122000000.0,not_applicable,4.2,5,5,5
+sales,LAGOS,Ikoyi,BLOCK_OF_FLATS,4000000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Ipaja,BLOCK_OF_FLATS,75500000.0,not_applicable,4.4,5,5,5
+sales,LAGOS,Ogba,BLOCK_OF_FLATS,356000000.0,not_applicable,4.8,5,5,5
+sales,LAGOS,Shomolu,BLOCK_OF_FLATS,290000000.0,not_applicable,7.0,5,5,5
+sales,LAGOS,Surulere,BLOCK_OF_FLATS,280000000.0,not_applicable,14.0,5,5,5
+sales,LAGOS,Yaba,BLOCK_OF_FLATS,300000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Abraham Adesanya,BUNGALOW,107500000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Ajah,BUNGALOW,130000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Akoka,BUNGALOW,240000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Awoyaya,BUNGALOW,130000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Ibeju-Lekki,BUNGALOW,85000000.0,not_applicable,37.0,5,5,5
+sales,LAGOS,Idera Scheme,BUNGALOW,85000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Ikorodu,BUNGALOW,51000000.0,not_applicable,7.8,5,5,5
+sales,LAGOS,Ikotun,BUNGALOW,30000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Ipaja,BUNGALOW,40000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Surulere,BUNGALOW,200000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Epe,COMMERCIAL_HOSPITALITY,58000000.0,not_applicable,10.0,5,5,5
+sales,LAGOS,Ikeja,COMMERCIAL_HOSPITALITY,680000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Lekki,COMMERCIAL_HOSPITALITY,2500000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Lekki Phase 1,COMMERCIAL_HOSPITALITY,467000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Victoria Island,COMMERCIAL_HOSPITALITY,6500000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Ikeja,COMMERCIAL_INDUSTRIAL,3060000000.0,not_applicable,6.2,5,5,5
+sales,LAGOS,Oregun,COMMERCIAL_INDUSTRIAL,6000000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Oshodi,COMMERCIAL_INDUSTRIAL,10750000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Ikeja,COMMERCIAL_OFFICE_RETAIL,1500000000.0,not_applicable,9.0,5,5,5
+sales,LAGOS,Ikorodu,COMMERCIAL_OFFICE_RETAIL,57500000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Lekki,COMMERCIAL_OFFICE_RETAIL,575000000.0,not_applicable,10.0,5,5,5
+sales,LAGOS,Lekki Phase 1,COMMERCIAL_OFFICE_RETAIL,825000000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Orchid,COMMERCIAL_OFFICE_RETAIL,65525000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Sangotedo,COMMERCIAL_OFFICE_RETAIL,162000000.0,not_applicable,33.0,5,5,5
+sales,LAGOS,Victoria Island,COMMERCIAL_OFFICE_RETAIL,10000000000.0,not_applicable,12.4,5,5,5
+sales,LAGOS,Abraham Adesanya,DETACHED_HOUSE,290000000.0,not_applicable,18.0,5,5,5
+sales,LAGOS,Abule Egba,DETACHED_HOUSE,330000000.0,not_applicable,9.0,5,5,5
+sales,LAGOS,Ado Road,DETACHED_HOUSE,240000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Agege,DETACHED_HOUSE,270000000.0,not_applicable,12.0,5,5,5
+sales,LAGOS,Ago Palace,DETACHED_HOUSE,250000000.0,not_applicable,5.8,5,5,5
+sales,LAGOS,Agungi,DETACHED_HOUSE,325000000.0,not_applicable,8.0,5,5,5
+sales,LAGOS,Ajah,DETACHED_HOUSE,250000000.0,not_applicable,103.2,5,5,5
+sales,LAGOS,Akoka,DETACHED_HOUSE,350000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Alimosho,DETACHED_HOUSE,251000000.0,not_applicable,9.0,5,5,5
+sales,LAGOS,Allen Avenue,DETACHED_HOUSE,613000000.0,not_applicable,4.8,5,5,5
+sales,LAGOS,Amuwo Odofin,DETACHED_HOUSE,400000000.0,not_applicable,11.0,5,5,5
+sales,LAGOS,Badore,DETACHED_HOUSE,142000000.0,not_applicable,3.2,5,5,5
+sales,LAGOS,Banana Island,DETACHED_HOUSE,4620000000.0,not_applicable,72.4,5,5,5
+sales,LAGOS,Berger,DETACHED_HOUSE,242500000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Elegushi,DETACHED_HOUSE,980000000.0,not_applicable,25.4,5,5,5
+sales,LAGOS,Freedom Way,DETACHED_HOUSE,1400000000.0,not_applicable,7.0,5,5,5
+sales,LAGOS,Gbagada,DETACHED_HOUSE,400000000.0,not_applicable,24.0,5,5,5
+sales,LAGOS,Ibeju-Lekki,DETACHED_HOUSE,291000000.0,not_applicable,14.4,5,5,5
+sales,LAGOS,Idado,DETACHED_HOUSE,290000000.0,not_applicable,10.0,5,5,5
+sales,LAGOS,Igbo Efon,DETACHED_HOUSE,350000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Ikate,DETACHED_HOUSE,945000000.0,not_applicable,48.8,5,5,5
+sales,LAGOS,Ikeja,DETACHED_HOUSE,554000000.0,not_applicable,73.4,5,5,5
+sales,LAGOS,Ikeja GRA,DETACHED_HOUSE,1925000000.0,not_applicable,22.0,5,5,5
+sales,LAGOS,Ikorodu,DETACHED_HOUSE,150000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Ikota,DETACHED_HOUSE,420000000.0,not_applicable,184.0,5,5,5
+sales,LAGOS,Ikotun,DETACHED_HOUSE,135000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Ikoyi,DETACHED_HOUSE,2600000000.0,not_applicable,160.8,5,5,5
+sales,LAGOS,Isheri North,DETACHED_HOUSE,259000000.0,not_applicable,16.8,5,5,5
+sales,LAGOS,Iyana Ipaja,DETACHED_HOUSE,160000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Lafiaji,DETACHED_HOUSE,440000000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Lagos Business School,DETACHED_HOUSE,230000000.0,not_applicable,3.4,5,5,5
+sales,LAGOS,Lagos Island,DETACHED_HOUSE,1600000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Lekki,DETACHED_HOUSE,458000000.0,not_applicable,396.8,5,5,5
+sales,LAGOS,Lekki Conservation,DETACHED_HOUSE,430000000.0,not_applicable,7.0,5,5,5
+sales,LAGOS,Lekki Phase 1,DETACHED_HOUSE,1100000000.0,not_applicable,185.2,5,5,5
+sales,LAGOS,Lekki Phase 2,DETACHED_HOUSE,450000000.0,not_applicable,19.0,5,5,5
+sales,LAGOS,Magodo,DETACHED_HOUSE,510000000.0,not_applicable,76.6,5,5,5
+sales,LAGOS,Maryland,DETACHED_HOUSE,650000000.0,not_applicable,25.6,5,5,5
+sales,LAGOS,Monastery Road,DETACHED_HOUSE,320000000.0,not_applicable,9.0,5,5,5
+sales,LAGOS,Nicon Town,DETACHED_HOUSE,1450000000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Ogba,DETACHED_HOUSE,260000000.0,not_applicable,22.2,5,5,5
+sales,LAGOS,Ogombo,DETACHED_HOUSE,300000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Ogudu,DETACHED_HOUSE,600000000.0,not_applicable,12.0,5,5,5
+sales,LAGOS,Ojo,DETACHED_HOUSE,305000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Ojodu Berger,DETACHED_HOUSE,330000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Ologolo,DETACHED_HOUSE,400000000.0,not_applicable,23.0,5,5,5
+sales,LAGOS,Omole Phase 1,DETACHED_HOUSE,700000000.0,not_applicable,35.8,5,5,5
+sales,LAGOS,Omole Phase 2,DETACHED_HOUSE,700000000.0,not_applicable,13.2,5,5,5
+sales,LAGOS,Oral Estate,DETACHED_HOUSE,450000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Orchid,DETACHED_HOUSE,400000000.0,not_applicable,145.2,5,5,5
+sales,LAGOS,Osapa,DETACHED_HOUSE,900000000.0,not_applicable,54.0,5,5,5
+sales,LAGOS,Osapa London,DETACHED_HOUSE,1060000000.0,not_applicable,56.2,5,5,5
+sales,LAGOS,Pinnock Beach Estate,DETACHED_HOUSE,1650000000.0,not_applicable,19.0,5,5,5
+sales,LAGOS,Royal Garden Estate,DETACHED_HOUSE,600000000.0,not_applicable,27.6,5,5,5
+sales,LAGOS,Sangotedo,DETACHED_HOUSE,220000000.0,not_applicable,63.0,5,5,5
+sales,LAGOS,Surulere,DETACHED_HOUSE,450000000.0,not_applicable,14.2,5,5,5
+sales,LAGOS,Thomas Estate,DETACHED_HOUSE,267500000.0,not_applicable,8.4,5,5,5
+sales,LAGOS,Victoria Garden City,DETACHED_HOUSE,520000000.0,not_applicable,11.0,5,5,5
+sales,LAGOS,Victoria Island,DETACHED_HOUSE,1600000000.0,not_applicable,29.4,5,5,5
+sales,LAGOS,Yaba,DETACHED_HOUSE,700000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Ibadan,LAND_COMMERCIAL,31500000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Ibeju-Lekki,LAND_COMMERCIAL,73600000.0,not_applicable,16.4,5,5,5
+sales,LAGOS,Ikeja,LAND_COMMERCIAL,1600000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Lekki,LAND_COMMERCIAL,268000000.0,not_applicable,6.6,5,5,5
+sales,LAGOS,Lekki Conservation,LAND_COMMERCIAL,260000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Lekki Phase 1,LAND_COMMERCIAL,100000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Omole Phase 2,LAND_COMMERCIAL,700000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Oshodi,LAND_COMMERCIAL,50000000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Victoria Island,LAND_COMMERCIAL,3000000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Yaba,LAND_COMMERCIAL,1100000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Abijo,LAND_RESIDENTIAL,68000000.0,not_applicable,15.6,5,5,5
+sales,LAGOS,Abule Egba,LAND_RESIDENTIAL,60000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Ado Road,LAND_RESIDENTIAL,80000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Agbara,LAND_RESIDENTIAL,35000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Agege,LAND_RESIDENTIAL,75000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Agidingbi,LAND_RESIDENTIAL,500000000.0,not_applicable,6.6,5,5,5
+sales,LAGOS,Ago Palace,LAND_RESIDENTIAL,210000000.0,not_applicable,4.6,5,5,5
+sales,LAGOS,Ajah,LAND_RESIDENTIAL,96100000.0,not_applicable,11.6,5,5,5
+sales,LAGOS,Akoka,LAND_RESIDENTIAL,120000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Alapere,LAND_RESIDENTIAL,60000000.0,not_applicable,15.0,5,5,5
+sales,LAGOS,Alimosho,LAND_RESIDENTIAL,82500000.0,not_applicable,8.0,5,5,5
+sales,LAGOS,Amuwo Odofin,LAND_RESIDENTIAL,1075000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Apapa,LAND_RESIDENTIAL,1590000000.0,not_applicable,10.8,5,5,5
+sales,LAGOS,Awoyaya,LAND_RESIDENTIAL,365000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Badagry,LAND_RESIDENTIAL,12750000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Badore,LAND_RESIDENTIAL,63000000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Banana Island,LAND_RESIDENTIAL,5500000.0,not_applicable,40.6,5,5,5
+sales,LAGOS,Berger,LAND_RESIDENTIAL,5500000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Eko Atlantic,LAND_RESIDENTIAL,1875.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Epe,LAND_RESIDENTIAL,6750000.0,not_applicable,34.4,5,5,5
+sales,LAGOS,Freedom Way,LAND_RESIDENTIAL,750000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Gbagada,LAND_RESIDENTIAL,96000000.0,not_applicable,12.2,5,5,5
+sales,LAGOS,Ibadan,LAND_RESIDENTIAL,19550000.0,not_applicable,6.8,5,5,5
+sales,LAGOS,Ibeju-Lekki,LAND_RESIDENTIAL,32000000.0,not_applicable,136.4,5,5,5
+sales,LAGOS,Idera Scheme,LAND_RESIDENTIAL,52000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Ikate,LAND_RESIDENTIAL,870000000.0,not_applicable,13.0,5,5,5
+sales,LAGOS,Ikeja,LAND_RESIDENTIAL,600000000.0,not_applicable,30.4,5,5,5
+sales,LAGOS,Ikeja GRA,LAND_RESIDENTIAL,2800000000.0,not_applicable,19.0,5,5,5
+sales,LAGOS,Ikorodu,LAND_RESIDENTIAL,11600000.0,not_applicable,62.2,5,5,5
+sales,LAGOS,Ikota,LAND_RESIDENTIAL,185000000.0,not_applicable,15.0,5,5,5
+sales,LAGOS,Ikotun,LAND_RESIDENTIAL,39000000.0,not_applicable,3.8,5,5,5
+sales,LAGOS,Ikoyi,LAND_RESIDENTIAL,5150000.0,not_applicable,65.0,5,5,5
+sales,LAGOS,Ilasan,LAND_RESIDENTIAL,350000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Ilupeju,LAND_RESIDENTIAL,141200000.0,not_applicable,7.4,5,5,5
+sales,LAGOS,Ipaja,LAND_RESIDENTIAL,34400000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Isolo,LAND_RESIDENTIAL,510000000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Jakande,LAND_RESIDENTIAL,630000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Ketu,LAND_RESIDENTIAL,10920000.0,not_applicable,7.0,5,5,5
+sales,LAGOS,Lagos Island,LAND_RESIDENTIAL,2500000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Lekki,LAND_RESIDENTIAL,329000000.0,not_applicable,81.2,5,5,5
+sales,LAGOS,Lekki Phase 1,LAND_RESIDENTIAL,724000000.0,not_applicable,63.0,5,5,5
+sales,LAGOS,Lekki Phase 2,LAND_RESIDENTIAL,275000000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Magodo,LAND_RESIDENTIAL,442000000.0,not_applicable,5.8,5,5,5
+sales,LAGOS,Maryland,LAND_RESIDENTIAL,346900000.0,not_applicable,10.4,5,5,5
+sales,LAGOS,Monastery Road,LAND_RESIDENTIAL,245000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Nicon Town,LAND_RESIDENTIAL,1500000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Ogba,LAND_RESIDENTIAL,134500000.0,not_applicable,4.4,5,5,5
+sales,LAGOS,Ogombo,LAND_RESIDENTIAL,130000000.0,not_applicable,8.0,5,5,5
+sales,LAGOS,Ogudu,LAND_RESIDENTIAL,124500000.0,not_applicable,6.4,5,5,5
+sales,LAGOS,Ojo,LAND_RESIDENTIAL,55000000.0,not_applicable,8.0,5,5,5
+sales,LAGOS,Ojodu Berger,LAND_RESIDENTIAL,75000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Okun Ajah,LAND_RESIDENTIAL,42500000.0,not_applicable,6.4,5,5,5
+sales,LAGOS,Omole Phase 2,LAND_RESIDENTIAL,700000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Onipanu,LAND_RESIDENTIAL,160000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Orchid,LAND_RESIDENTIAL,244000000.0,not_applicable,12.8,5,5,5
+sales,LAGOS,Osapa,LAND_RESIDENTIAL,500000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Osapa London,LAND_RESIDENTIAL,360000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Pinnock Beach Estate,LAND_RESIDENTIAL,617500000.0,not_applicable,10.0,5,5,5
+sales,LAGOS,Redemption Camp,LAND_RESIDENTIAL,15000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Rockstone Estate,LAND_RESIDENTIAL,120000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Royal Garden Estate,LAND_RESIDENTIAL,350000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Sangotedo,LAND_RESIDENTIAL,81440000.0,not_applicable,38.0,5,5,5
+sales,LAGOS,Shangisha,LAND_RESIDENTIAL,455000000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Shomolu,LAND_RESIDENTIAL,178000000.0,not_applicable,6.8,5,5,5
+sales,LAGOS,Surulere,LAND_RESIDENTIAL,360000000.0,not_applicable,25.8,5,5,5
+sales,LAGOS,Victoria Garden City,LAND_RESIDENTIAL,390000000.0,not_applicable,12.0,5,5,5
+sales,LAGOS,Victoria Island,LAND_RESIDENTIAL,39000000.0,not_applicable,89.4,5,5,5
+sales,LAGOS,Victory Park Estate,LAND_RESIDENTIAL,450000000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Yaba,LAND_RESIDENTIAL,415000000.0,not_applicable,13.4,5,5,5
+sales,LAGOS,Apapa,OTHER,45000000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Ikoyi,OTHER,4600000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Lagos Island,OTHER,11750000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Abijo,SEMI_DETACHED_HOUSE,95000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Abraham Adesanya,SEMI_DETACHED_HOUSE,174500000.0,not_applicable,15.6,5,5,5
+sales,LAGOS,Ado Road,SEMI_DETACHED_HOUSE,160000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Agege,SEMI_DETACHED_HOUSE,240000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Ajah,SEMI_DETACHED_HOUSE,158000000.0,not_applicable,40.4,5,5,5
+sales,LAGOS,Banana Island,SEMI_DETACHED_HOUSE,1001750000.0,not_applicable,8.0,5,5,5
+sales,LAGOS,Elegushi,SEMI_DETACHED_HOUSE,325000000.0,not_applicable,10.0,5,5,5
+sales,LAGOS,Gbagada,SEMI_DETACHED_HOUSE,320000000.0,not_applicable,34.0,5,5,5
+sales,LAGOS,Ibeju-Lekki,SEMI_DETACHED_HOUSE,109440000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Idera Scheme,SEMI_DETACHED_HOUSE,109440000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Ikate,SEMI_DETACHED_HOUSE,925000000.0,not_applicable,20.0,5,5,5
+sales,LAGOS,Ikeja,SEMI_DETACHED_HOUSE,400000000.0,not_applicable,38.0,5,5,5
+sales,LAGOS,Ikeja GRA,SEMI_DETACHED_HOUSE,972000000.0,not_applicable,16.6,5,5,5
+sales,LAGOS,Ikota,SEMI_DETACHED_HOUSE,209000000.0,not_applicable,84.4,5,5,5
+sales,LAGOS,Ikoyi,SEMI_DETACHED_HOUSE,1300000000.0,not_applicable,24.0,5,5,5
+sales,LAGOS,Isheri North,SEMI_DETACHED_HOUSE,250000000.0,not_applicable,8.0,5,5,5
+sales,LAGOS,Lagos Business School,SEMI_DETACHED_HOUSE,162500000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Lekki,SEMI_DETACHED_HOUSE,220000000.0,not_applicable,80.2,5,5,5
+sales,LAGOS,Lekki Phase 1,SEMI_DETACHED_HOUSE,670000000.0,not_applicable,47.6,5,5,5
+sales,LAGOS,Lekki Phase 2,SEMI_DETACHED_HOUSE,178000000.0,not_applicable,10.6,5,5,5
+sales,LAGOS,Magodo,SEMI_DETACHED_HOUSE,350000000.0,not_applicable,31.0,5,5,5
+sales,LAGOS,Maryland,SEMI_DETACHED_HOUSE,330000000.0,not_applicable,15.4,5,5,5
+sales,LAGOS,Ogba,SEMI_DETACHED_HOUSE,300000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Ogudu,SEMI_DETACHED_HOUSE,382000000.0,not_applicable,18.8,5,5,5
+sales,LAGOS,Okun Ajah,SEMI_DETACHED_HOUSE,110000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Ologolo,SEMI_DETACHED_HOUSE,295500000.0,not_applicable,6.8,5,5,5
+sales,LAGOS,Omole Phase 1,SEMI_DETACHED_HOUSE,450000000.0,not_applicable,8.8,5,5,5
+sales,LAGOS,Omole Phase 2,SEMI_DETACHED_HOUSE,469000000.0,not_applicable,5.4,5,5,5
+sales,LAGOS,Orchid,SEMI_DETACHED_HOUSE,208000000.0,not_applicable,47.2,5,5,5
+sales,LAGOS,Osapa,SEMI_DETACHED_HOUSE,250000000.0,not_applicable,6.6,5,5,5
+sales,LAGOS,Osapa London,SEMI_DETACHED_HOUSE,255000000.0,not_applicable,14.0,5,5,5
+sales,LAGOS,Sangotedo,SEMI_DETACHED_HOUSE,170000000.0,not_applicable,28.6,5,5,5
+sales,LAGOS,Surulere,SEMI_DETACHED_HOUSE,290000000.0,not_applicable,16.6,5,5,5
+sales,LAGOS,Thomas Estate,SEMI_DETACHED_HOUSE,125000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Victoria Garden City,SEMI_DETACHED_HOUSE,350000000.0,not_applicable,5.8,5,5,5
+sales,LAGOS,Victoria Island,SEMI_DETACHED_HOUSE,800000000.0,not_applicable,18.0,5,5,5
+sales,LAGOS,Yaba,SEMI_DETACHED_HOUSE,300000000.0,not_applicable,17.0,5,5,5
+sales,LAGOS,Abijo,TERRACED_HOUSE,80000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Abraham Adesanya,TERRACED_HOUSE,133000000.0,not_applicable,24.2,5,5,5
+sales,LAGOS,Agege,TERRACED_HOUSE,240000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Ago Palace,TERRACED_HOUSE,170000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Ajah,TERRACED_HOUSE,110000000.0,not_applicable,52.2,5,5,5
+sales,LAGOS,Allen Avenue,TERRACED_HOUSE,425000000.0,not_applicable,4.0,5,5,5
+sales,LAGOS,Banana Island,TERRACED_HOUSE,2550000000.0,not_applicable,12.0,5,5,5
+sales,LAGOS,Elegushi,TERRACED_HOUSE,300000000.0,not_applicable,18.8,5,5,5
+sales,LAGOS,Freedom Way,TERRACED_HOUSE,650000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Gbagada,TERRACED_HOUSE,240000000.0,not_applicable,17.0,5,5,5
+sales,LAGOS,Ibeju-Lekki,TERRACED_HOUSE,111000000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Idera Scheme,TERRACED_HOUSE,91800000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Ikate,TERRACED_HOUSE,341000000.0,not_applicable,29.6,5,5,5
+sales,LAGOS,Ikeja,TERRACED_HOUSE,350000000.0,not_applicable,33.8,5,5,5
+sales,LAGOS,Ikeja GRA,TERRACED_HOUSE,550000000.0,not_applicable,11.8,5,5,5
+sales,LAGOS,Ikota,TERRACED_HOUSE,160000000.0,not_applicable,46.6,5,5,5
+sales,LAGOS,Ikoyi,TERRACED_HOUSE,1100000000.0,not_applicable,41.8,5,5,5
+sales,LAGOS,Isheri North,TERRACED_HOUSE,180000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Jakande,TERRACED_HOUSE,250000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Lafiaji,TERRACED_HOUSE,155000000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Lagos Business School,TERRACED_HOUSE,149900000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Lekki,TERRACED_HOUSE,230000000.0,not_applicable,86.4,5,5,5
+sales,LAGOS,Lekki Conservation,TERRACED_HOUSE,375000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Lekki Phase 1,TERRACED_HOUSE,590000000.0,not_applicable,71.8,5,5,5
+sales,LAGOS,Lekki Phase 2,TERRACED_HOUSE,150000000.0,not_applicable,15.2,5,5,5
+sales,LAGOS,Magodo,TERRACED_HOUSE,290000000.0,not_applicable,19.0,5,5,5
+sales,LAGOS,Maryland,TERRACED_HOUSE,330000000.0,not_applicable,15.0,5,5,5
+sales,LAGOS,Ogba,TERRACED_HOUSE,290000000.0,not_applicable,6.0,5,5,5
+sales,LAGOS,Ogudu,TERRACED_HOUSE,335000000.0,not_applicable,16.4,5,5,5
+sales,LAGOS,Ojo,TERRACED_HOUSE,310000000.0,not_applicable,3.4,5,5,5
+sales,LAGOS,Ojodu Berger,TERRACED_HOUSE,250000000.0,not_applicable,4.8,5,5,5
+sales,LAGOS,Ologolo,TERRACED_HOUSE,200000000.0,not_applicable,19.0,5,5,5
+sales,LAGOS,Olokonla,TERRACED_HOUSE,150000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Omole Phase 1,TERRACED_HOUSE,350000000.0,not_applicable,9.2,5,5,5
+sales,LAGOS,Orchid,TERRACED_HOUSE,140000000.0,not_applicable,50.6,5,5,5
+sales,LAGOS,Oregun,TERRACED_HOUSE,304000000.0,not_applicable,5.8,5,5,5
+sales,LAGOS,Osapa,TERRACED_HOUSE,330000000.0,not_applicable,5.0,5,5,5
+sales,LAGOS,Osapa London,TERRACED_HOUSE,274000000.0,not_applicable,11.4,5,5,5
+sales,LAGOS,Sangotedo,TERRACED_HOUSE,121500000.0,not_applicable,19.6,5,5,5
+sales,LAGOS,Surulere,TERRACED_HOUSE,350000000.0,not_applicable,17.2,5,5,5
+sales,LAGOS,Thomas Estate,TERRACED_HOUSE,128000000.0,not_applicable,3.0,5,5,5
+sales,LAGOS,Victoria Garden City,TERRACED_HOUSE,169000000.0,not_applicable,3.6,5,5,5
+sales,LAGOS,Victoria Island,TERRACED_HOUSE,850000000.0,not_applicable,28.8,5,5,5
+sales,OGUN,Abeokuta,1_BED_FLAT,12000000.0,not_applicable,3.6,5,5,5
+sales,OGUN,Obafemi Owode,2_BED_FLAT,47000000.0,not_applicable,3.0,5,5,5
+sales,OGUN,Abeokuta,BUNGALOW,50000000.0,not_applicable,4.0,5,5,5
+sales,OGUN,Obafemi Owode,BUNGALOW,41500000.0,not_applicable,4.0,5,5,5
+sales,OGUN,Obafemi Owode,DETACHED_HOUSE,10000000.0,not_applicable,3.0,5,5,5
+sales,OGUN,Abeokuta,LAND_RESIDENTIAL,10500000.0,not_applicable,14.6,5,5,5
+sales,OGUN,Ado,LAND_RESIDENTIAL,4000000.0,not_applicable,5.0,5,5,5
+sales,OGUN,Agbara,LAND_RESIDENTIAL,4500000.0,not_applicable,3.0,5,5,5
+sales,OGUN,Ewekoro,LAND_RESIDENTIAL,740000.0,not_applicable,4.8,5,5,5
+sales,OGUN,Ijebu Ode,LAND_RESIDENTIAL,7360000.0,not_applicable,22.4,5,5,5
+sales,OGUN,Mowe,LAND_RESIDENTIAL,9200000.0,not_applicable,9.2,5,5,5
+sales,OGUN,Obafemi Owode,LAND_RESIDENTIAL,7000000.0,not_applicable,11.4,5,5,5
+sales,OGUN,Odogbolu,LAND_RESIDENTIAL,2500000.0,not_applicable,5.0,5,5,5
+sales,OGUN,Ofada,LAND_RESIDENTIAL,7350000.0,not_applicable,15.6,5,5,5
+sales,OGUN,Sagamu,LAND_RESIDENTIAL,57800000.0,not_applicable,7.2,5,5,5
+sales,OGUN,Obafemi Owode,SEMI_DETACHED_HOUSE,200000000.0,not_applicable,5.0,5,5,5
+sales,PH,Port Harcourt,2_BED_FLAT,96000000.0,not_applicable,7.4,5,5,5
+sales,PH,Port Harcourt,3_BED_FLAT,147500000.0,not_applicable,4.0,5,5,5
+sales,PH,Port Harcourt,4_PLUS_BED_FLAT,222500000.0,not_applicable,6.0,5,5,5
+sales,PH,Port Harcourt,BUNGALOW,96000000.0,not_applicable,3.4,5,5,5
+sales,PH,Port Harcourt,DETACHED_HOUSE,250000000.0,not_applicable,13.0,5,5,5
+sales,PH,Port Harcourt,LAND_COMMERCIAL,565400000.0,not_applicable,3.0,5,5,5
+sales,PH,Port Harcourt,LAND_RESIDENTIAL,27500000.0,not_applicable,24.0,5,5,5
+sales,PH,Port Harcourt,SEMI_DETACHED_HOUSE,215000000.0,not_applicable,4.0,5,5,5
+sales,PH,Port Harcourt,TERRACED_HOUSE,190000000.0,not_applicable,7.0,5,5,5
+rentals,ABUJA,Apo,1_BED_FLAT,1850000.0,year_assumed,6.0,5,5,5
+rentals,ABUJA,Bwari,1_BED_FLAT,575000.0,year_assumed,4.0,5,5,5
+rentals,ABUJA,Dawaki,1_BED_FLAT,4500000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Guzape,1_BED_FLAT,6000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Gwarinpa,1_BED_FLAT,2750000.0,year_assumed,4.0,5,5,5
+rentals,ABUJA,Jahi,1_BED_FLAT,2000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Kubwa,1_BED_FLAT,900000.0,year_assumed,14.6,5,5,5
+rentals,ABUJA,Life Camp,1_BED_FLAT,2500000.0,year_assumed,6.0,5,5,5
+rentals,ABUJA,Lokogoma,1_BED_FLAT,1280000.0,year_assumed,6.6,5,5,5
+rentals,ABUJA,Lugbe,1_BED_FLAT,2200000.0,year_assumed,4.0,5,5,5
+rentals,ABUJA,Maitama,1_BED_FLAT,7000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Utako,1_BED_FLAT,4000000.0,year_assumed,4.0,5,5,5
+rentals,ABUJA,Apo,2_BED_FLAT,4000000.0,year_assumed,9.0,5,5,5
+rentals,ABUJA,Durumi,2_BED_FLAT,5000000.0,year_assumed,6.8,5,5,5
+rentals,ABUJA,Garki,2_BED_FLAT,3200000.0,year_assumed,5.0,5,5,5
+rentals,ABUJA,Gwagwalada,2_BED_FLAT,1300000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Gwarinpa,2_BED_FLAT,6000000.0,year_assumed,5.0,5,5,5
+rentals,ABUJA,Jabi,2_BED_FLAT,6000000.0,year_assumed,12.0,5,5,5
+rentals,ABUJA,Jahi,2_BED_FLAT,9400000.0,year_assumed,14.4,5,5,5
+rentals,ABUJA,Katampe,2_BED_FLAT,7900000.0,year_assumed,7.2,5,5,5
+rentals,ABUJA,Kubwa,2_BED_FLAT,3000000.0,year_assumed,11.8,5,5,5
+rentals,ABUJA,Life Camp,2_BED_FLAT,3650000.0,year_assumed,6.0,5,5,5
+rentals,ABUJA,Lokogoma,2_BED_FLAT,3000000.0,year_assumed,5.0,5,5,5
+rentals,ABUJA,Lugbe,2_BED_FLAT,3000000.0,year_assumed,7.0,5,5,5
+rentals,ABUJA,Mabushi,2_BED_FLAT,13000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Utako,2_BED_FLAT,24400000.0,year_assumed,3.8,5,5,5
+rentals,ABUJA,Wuse 2,2_BED_FLAT,5000000.0,year_assumed,5.0,5,5,5
+rentals,ABUJA,Wuye,2_BED_FLAT,14000000.0,year_assumed,5.4,5,5,5
+rentals,ABUJA,Apo,3_BED_FLAT,6700000.0,year_assumed,3.4,5,5,5
+rentals,ABUJA,Asokoro,3_BED_FLAT,10906000.0,year_assumed,8.0,5,5,5
+rentals,ABUJA,Garki,3_BED_FLAT,9000000.0,year_assumed,8.0,5,5,5
+rentals,ABUJA,Guzape,3_BED_FLAT,11000000.0,year_assumed,8.8,5,5,5
+rentals,ABUJA,Gwarinpa,3_BED_FLAT,7100000.0,year_assumed,4.8,5,5,5
+rentals,ABUJA,Idu,3_BED_FLAT,6000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Jabi,3_BED_FLAT,10000000.0,year_assumed,9.0,5,5,5
+rentals,ABUJA,Jahi,3_BED_FLAT,12000000.0,year_assumed,15.0,5,5,5
+rentals,ABUJA,Kado,3_BED_FLAT,11000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Katampe,3_BED_FLAT,11300000.0,year_assumed,11.0,5,5,5
+rentals,ABUJA,Life Camp,3_BED_FLAT,6500000.0,year_assumed,5.2,5,5,5
+rentals,ABUJA,Lugbe,3_BED_FLAT,6150000.0,year_assumed,4.4,5,5,5
+rentals,ABUJA,Mabushi,3_BED_FLAT,10000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Maitama,3_BED_FLAT,29900000.0,year_assumed,10.4,5,5,5
+rentals,ABUJA,Wuse,3_BED_FLAT,6500000.0,year_assumed,4.0,5,5,5
+rentals,ABUJA,Wuse 2,3_BED_FLAT,15000000.0,year_assumed,9.0,5,5,5
+rentals,ABUJA,Wuye,3_BED_FLAT,17000000.0,year_assumed,7.0,5,5,5
+rentals,ABUJA,Guzape,4_PLUS_BED_FLAT,18500000.0,year_assumed,8.0,5,5,5
+rentals,ABUJA,Gwarinpa,4_PLUS_BED_FLAT,11400003.6,year_assumed,4.2,5,5,5
+rentals,ABUJA,Jabi,4_PLUS_BED_FLAT,12000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Jahi,4_PLUS_BED_FLAT,15900000.0,year_assumed,3.6,5,5,5
+rentals,ABUJA,Katampe,4_PLUS_BED_FLAT,20000000.0,year_assumed,3.4,5,5,5
+rentals,ABUJA,Lokogoma,4_PLUS_BED_FLAT,10000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Wuse,4_PLUS_BED_FLAT,25000000.0,year_assumed,4.0,5,5,5
+rentals,ABUJA,Wuye,4_PLUS_BED_FLAT,23000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Lugbe,BLOCK_OF_FLATS,2500000.0,year_assumed,5.0,5,5,5
+rentals,ABUJA,Galadimawa,BUNGALOW,6250000.0,year_assumed,6.0,5,5,5
+rentals,ABUJA,Lokogoma,BUNGALOW,5250000.0,year_assumed,4.0,5,5,5
+rentals,ABUJA,Lugbe,BUNGALOW,3500000.0,year_assumed,3.8,5,5,5
+rentals,ABUJA,Garki,COMMERCIAL_OFFICE_RETAIL,7000000.0,year_assumed,5.0,5,5,5
+rentals,ABUJA,Gwarinpa,COMMERCIAL_OFFICE_RETAIL,6000000.0,year_assumed,8.0,5,5,5
+rentals,ABUJA,Jabi,COMMERCIAL_OFFICE_RETAIL,15000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Maitama,COMMERCIAL_OFFICE_RETAIL,40000000.0,year_assumed,3.4,5,5,5
+rentals,ABUJA,Wuse,COMMERCIAL_OFFICE_RETAIL,11000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Wuse 2,COMMERCIAL_OFFICE_RETAIL,13100000.0,year_assumed,13.2,5,5,5
+rentals,ABUJA,Asokoro,DETACHED_HOUSE,40000000.0,year_assumed,17.6,5,5,5
+rentals,ABUJA,Guzape,DETACHED_HOUSE,35000000.0,year_assumed,12.0,5,5,5
+rentals,ABUJA,Gwarinpa,DETACHED_HOUSE,17800000.0,year_assumed,6.6,5,5,5
+rentals,ABUJA,Jabi,DETACHED_HOUSE,60000000.0,year_assumed,5.0,5,5,5
+rentals,ABUJA,Katampe,DETACHED_HOUSE,35000000.0,year_assumed,10.0,5,5,5
+rentals,ABUJA,Lokogoma,DETACHED_HOUSE,6000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Lugbe,DETACHED_HOUSE,8000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Maitama,DETACHED_HOUSE,96000000.0,year_assumed,14.2,5,5,5
+rentals,ABUJA,Utako,DETACHED_HOUSE,30000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Wuse,DETACHED_HOUSE,27000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Wuse 2,DETACHED_HOUSE,75000000.0,year_assumed,4.0,5,5,5
+rentals,ABUJA,Wuye,DETACHED_HOUSE,27000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Asokoro,SEMI_DETACHED_HOUSE,39500000.0,year_assumed,4.8,5,5,5
+rentals,ABUJA,Guzape,SEMI_DETACHED_HOUSE,40000000.0,year_assumed,4.0,5,5,5
+rentals,ABUJA,Jabi,SEMI_DETACHED_HOUSE,20000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Katampe,SEMI_DETACHED_HOUSE,30000000.0,year_assumed,9.0,5,5,5
+rentals,ABUJA,Maitama,SEMI_DETACHED_HOUSE,45000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Apo,TERRACED_HOUSE,10000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Asokoro,TERRACED_HOUSE,10000000.0,year_assumed,10.8,5,5,5
+rentals,ABUJA,Durumi,TERRACED_HOUSE,15000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Gaduwa,TERRACED_HOUSE,9300000.0,year_assumed,4.4,5,5,5
+rentals,ABUJA,Guzape,TERRACED_HOUSE,16000000.0,year_assumed,29.8,5,5,5
+rentals,ABUJA,Gwarinpa,TERRACED_HOUSE,6000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Jabi,TERRACED_HOUSE,15000000.0,year_assumed,4.2,5,5,5
+rentals,ABUJA,Jahi,TERRACED_HOUSE,18000000.0,year_assumed,12.0,5,5,5
+rentals,ABUJA,Katampe,TERRACED_HOUSE,16000000.0,year_assumed,7.0,5,5,5
+rentals,ABUJA,Life Camp,TERRACED_HOUSE,11500000.0,year_assumed,10.0,5,5,5
+rentals,ABUJA,Lugbe,TERRACED_HOUSE,6500000.0,year_assumed,4.0,5,5,5
+rentals,ABUJA,Mabushi,TERRACED_HOUSE,16500000.0,year_assumed,3.6,5,5,5
+rentals,ABUJA,Maitama,TERRACED_HOUSE,50000000.0,year_assumed,10.4,5,5,5
+rentals,ABUJA,Wuse 2,TERRACED_HOUSE,110000000.0,year_assumed,3.0,5,5,5
+rentals,ABUJA,Wuye,TERRACED_HOUSE,20000000.0,year_assumed,6.8,5,5,5
+rentals,ENUGU,Enugu,1_BED_FLAT,650000.0,year_assumed,4.0,5,5,5
+rentals,ENUGU,Enugu,3_BED_FLAT,2200000.0,year_assumed,3.0,5,5,5
+rentals,ENUGU,Enugu,COMMERCIAL_OFFICE_RETAIL,500000.0,year_assumed,3.0,5,5,5
+rentals,IBADAN,Ibadan,1_BED_FLAT,910000.0,year_assumed,27.2,5,5,5
+rentals,IBADAN,Ibadan,2_BED_FLAT,1940000.0,year_assumed,59.8,5,5,5
+rentals,IBADAN,Oluyole,2_BED_FLAT,2200000.0,year_assumed,3.8,5,5,5
+rentals,IBADAN,Tipper Garage,2_BED_FLAT,1050000.0,year_assumed,4.0,5,5,5
+rentals,IBADAN,Ibadan,3_BED_FLAT,2500000.0,year_assumed,53.0,5,5,5
+rentals,IBADAN,Jericho,3_BED_FLAT,8000000.0,year_assumed,5.0,5,5,5
+rentals,IBADAN,Oluyole,3_BED_FLAT,2947000.0,year_assumed,8.4,5,5,5
+rentals,IBADAN,Ring Road,3_BED_FLAT,3000000.0,year_assumed,3.0,5,5,5
+rentals,IBADAN,Ibadan,4_PLUS_BED_FLAT,5000000.0,year_assumed,11.0,5,5,5
+rentals,IBADAN,Ibadan,COMMERCIAL_INDUSTRIAL,7500000.0,year_assumed,6.0,5,5,5
+rentals,IBADAN,Ibadan,COMMERCIAL_OFFICE_RETAIL,2850000.0,year_assumed,15.4,5,5,5
+rentals,IBADAN,Ibadan,DETACHED_HOUSE,8000000.0,year_assumed,21.8,5,5,5
+rentals,IBADAN,Ibadan,OTHER,10000000.0,year_assumed,3.0,5,5,5
+rentals,IBADAN,Ibadan,TERRACED_HOUSE,8000000.0,year_assumed,18.8,5,5,5
+rentals,LAGOS,Abijo,1_BED_FLAT,1760000.0,year_assumed,10.4,5,5,5
+rentals,LAGOS,Abraham Adesanya,1_BED_FLAT,2500000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Abule Egba,1_BED_FLAT,800000.0,year_assumed,7.0,5,5,5
+rentals,LAGOS,Ado Road,1_BED_FLAT,1500000.0,year_assumed,9.0,5,5,5
+rentals,LAGOS,Ago Palace,1_BED_FLAT,2500000.0,year_assumed,7.0,5,5,5
+rentals,LAGOS,Agungi,1_BED_FLAT,3290000.0,year_assumed,18.4,5,5,5
+rentals,LAGOS,Ajah,1_BED_FLAT,1200000.0,year_assumed,14.0,5,5,5
+rentals,LAGOS,Akoka,1_BED_FLAT,2490000.0,year_assumed,18.4,5,5,5
+rentals,LAGOS,Alapere,1_BED_FLAT,1800000.0,year_assumed,14.8,5,5,5
+rentals,LAGOS,Alpha Beach,1_BED_FLAT,3500000.0,year_assumed,8.0,5,5,5
+rentals,LAGOS,Awoyaya,1_BED_FLAT,1000000.0,year_assumed,8.0,5,5,5
+rentals,LAGOS,Badore,1_BED_FLAT,1500000.0,year_assumed,69.6,5,5,5
+rentals,LAGOS,Banana Island,1_BED_FLAT,15000000.0,year_assumed,10.0,5,5,5
+rentals,LAGOS,Bariga,1_BED_FLAT,1660000.0,year_assumed,5.4,5,5,5
+rentals,LAGOS,Chevy View,1_BED_FLAT,4500000.0,year_assumed,3.8,5,5,5
+rentals,LAGOS,Chevy View Estate,1_BED_FLAT,2470000.0,year_assumed,10.8,5,5,5
+rentals,LAGOS,Elegushi,1_BED_FLAT,2500000.0,year_assumed,27.2,5,5,5
+rentals,LAGOS,Freedom Way,1_BED_FLAT,8000000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Gbagada,1_BED_FLAT,2500000.0,year_assumed,29.0,5,5,5
+rentals,LAGOS,Greenville Estate,1_BED_FLAT,1800000.0,year_assumed,8.0,5,5,5
+rentals,LAGOS,Ibeju-Lekki,1_BED_FLAT,1030000.0,year_assumed,14.8,5,5,5
+rentals,LAGOS,Idado,1_BED_FLAT,3000000.0,year_assumed,8.0,5,5,5
+rentals,LAGOS,Igbo Efon,1_BED_FLAT,3250000.0,year_assumed,14.0,5,5,5
+rentals,LAGOS,Ikate,1_BED_FLAT,5000000.0,year_assumed,42.0,5,5,5
+rentals,LAGOS,Ikeja,1_BED_FLAT,2250000.0,year_assumed,16.0,5,5,5
+rentals,LAGOS,Ikorodu,1_BED_FLAT,400000.0,year_assumed,44.6,5,5,5
+rentals,LAGOS,Ikota,1_BED_FLAT,3000000.0,year_assumed,69.8,5,5,5
+rentals,LAGOS,Ikotun,1_BED_FLAT,730000.0,year_assumed,7.6,5,5,5
+rentals,LAGOS,Ikoyi,1_BED_FLAT,13600000.0,year_assumed,21.4,5,5,5
+rentals,LAGOS,Ilaje,1_BED_FLAT,1650000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Ilasan,1_BED_FLAT,4500000.0,year_assumed,15.8,5,5,5
+rentals,LAGOS,Ilupeju,1_BED_FLAT,1800000.0,year_assumed,3.8,5,5,5
+rentals,LAGOS,Ipaja,1_BED_FLAT,500000.0,year_assumed,7.0,5,5,5
+rentals,LAGOS,Isolo,1_BED_FLAT,2500000.0,year_assumed,7.0,5,5,5
+rentals,LAGOS,Jakande,1_BED_FLAT,2800000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Kosofe,1_BED_FLAT,2000000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Lekki,1_BED_FLAT,3500000.0,year_assumed,150.6,5,5,5
+rentals,LAGOS,Lekki Conservation,1_BED_FLAT,2440000.0,year_assumed,8.2,5,5,5
+rentals,LAGOS,Lekki Phase 1,1_BED_FLAT,7000000.0,year_assumed,152.4,5,5,5
+rentals,LAGOS,Lekki Phase 2,1_BED_FLAT,2300000.0,year_assumed,19.0,5,5,5
+rentals,LAGOS,Magodo,1_BED_FLAT,2750000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Maryland,1_BED_FLAT,4000000.0,year_assumed,7.0,5,5,5
+rentals,LAGOS,Mobil Road,1_BED_FLAT,2500000.0,year_assumed,6.0,5,5,5
+rentals,LAGOS,Mushin,1_BED_FLAT,1150000.0,year_assumed,6.0,5,5,5
+rentals,LAGOS,Ogba,1_BED_FLAT,1580000.0,year_assumed,18.2,5,5,5
+rentals,LAGOS,Ogombo,1_BED_FLAT,1540000.0,year_assumed,12.6,5,5,5
+rentals,LAGOS,Ogudu,1_BED_FLAT,2000000.0,year_assumed,24.0,5,5,5
+rentals,LAGOS,Ojo,1_BED_FLAT,1433000.0,year_assumed,3.6,5,5,5
+rentals,LAGOS,Ologolo,1_BED_FLAT,3500000.0,year_assumed,42.4,5,5,5
+rentals,LAGOS,Onipanu,1_BED_FLAT,1750000.0,year_assumed,6.0,5,5,5
+rentals,LAGOS,Oral Estate,1_BED_FLAT,2900000.0,year_assumed,8.8,5,5,5
+rentals,LAGOS,Orchid,1_BED_FLAT,2489000.0,year_assumed,124.4,5,5,5
+rentals,LAGOS,Oregun,1_BED_FLAT,2400000.0,year_assumed,10.6,5,5,5
+rentals,LAGOS,Osapa,1_BED_FLAT,3140000.0,year_assumed,13.8,5,5,5
+rentals,LAGOS,Osapa London,1_BED_FLAT,3500000.0,year_assumed,37.2,5,5,5
+rentals,LAGOS,Palmgrove,1_BED_FLAT,1700000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Sangotedo,1_BED_FLAT,2000000.0,year_assumed,59.0,5,5,5
+rentals,LAGOS,Shomolu,1_BED_FLAT,1880000.0,year_assumed,56.2,5,5,5
+rentals,LAGOS,Surulere,1_BED_FLAT,2500000.0,year_assumed,22.6,5,5,5
+rentals,LAGOS,Thomas Estate,1_BED_FLAT,1500000.0,year_assumed,16.8,5,5,5
+rentals,LAGOS,Unity Estate,1_BED_FLAT,1800000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Victoria Island,1_BED_FLAT,8000000.0,year_assumed,53.2,5,5,5
+rentals,LAGOS,Yaba,1_BED_FLAT,2000000.0,year_assumed,58.8,5,5,5
+rentals,LAGOS,Abijo,2_BED_FLAT,2850000.0,year_assumed,4.4,5,5,5
+rentals,LAGOS,Abraham Adesanya,2_BED_FLAT,5750000.0,year_assumed,20.8,5,5,5
+rentals,LAGOS,Abule Egba,2_BED_FLAT,3050000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Agege,2_BED_FLAT,2800000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Ago Palace,2_BED_FLAT,3500000.0,year_assumed,14.6,5,5,5
+rentals,LAGOS,Agungi,2_BED_FLAT,6000000.0,year_assumed,16.6,5,5,5
+rentals,LAGOS,Ajah,2_BED_FLAT,3500000.0,year_assumed,15.4,5,5,5
+rentals,LAGOS,Alapere,2_BED_FLAT,3500000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Alimosho,2_BED_FLAT,2500000.0,year_assumed,5.6,5,5,5
+rentals,LAGOS,Alpha Beach,2_BED_FLAT,5250000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Awoyaya,2_BED_FLAT,2500000.0,year_assumed,3.6,5,5,5
+rentals,LAGOS,Badore,2_BED_FLAT,2500000.0,year_assumed,36.2,5,5,5
+rentals,LAGOS,Banana Island,2_BED_FLAT,30000000.0,year_assumed,23.8,5,5,5
+rentals,LAGOS,Berger,2_BED_FLAT,3500000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Chevy View Estate,2_BED_FLAT,1840000.0,year_assumed,3.4,5,5,5
+rentals,LAGOS,Elegushi,2_BED_FLAT,10000000.0,year_assumed,64.6,5,5,5
+rentals,LAGOS,Freedom Way,2_BED_FLAT,13000000.0,year_assumed,17.0,5,5,5
+rentals,LAGOS,Gbagada,2_BED_FLAT,4500000.0,year_assumed,15.0,5,5,5
+rentals,LAGOS,Ibeju-Lekki,2_BED_FLAT,2000000.0,year_assumed,15.4,5,5,5
+rentals,LAGOS,Igbo Efon,2_BED_FLAT,5050000.0,year_assumed,11.0,5,5,5
+rentals,LAGOS,Ikate,2_BED_FLAT,10000000.0,year_assumed,117.0,5,5,5
+rentals,LAGOS,Ikeja,2_BED_FLAT,3900000.0,year_assumed,23.8,5,5,5
+rentals,LAGOS,Ikeja GRA,2_BED_FLAT,17000000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Ikorodu,2_BED_FLAT,1500000.0,year_assumed,23.6,5,5,5
+rentals,LAGOS,Ikota,2_BED_FLAT,4000000.0,year_assumed,23.8,5,5,5
+rentals,LAGOS,Ikotun,2_BED_FLAT,1500000.0,year_assumed,6.4,5,5,5
+rentals,LAGOS,Ikoyi,2_BED_FLAT,29990000.0,year_assumed,68.4,5,5,5
+rentals,LAGOS,Ilaje,2_BED_FLAT,3200000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Ilasan,2_BED_FLAT,9000000.0,year_assumed,52.4,5,5,5
+rentals,LAGOS,Ipaja,2_BED_FLAT,2500000.0,year_assumed,10.0,5,5,5
+rentals,LAGOS,Isheri,2_BED_FLAT,1350000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Isheri North,2_BED_FLAT,3000000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Isolo,2_BED_FLAT,3000000.0,year_assumed,13.0,5,5,5
+rentals,LAGOS,Lekki,2_BED_FLAT,7050000.0,year_assumed,123.4,5,5,5
+rentals,LAGOS,Lekki Conservation,2_BED_FLAT,6650000.0,year_assumed,9.4,5,5,5
+rentals,LAGOS,Lekki Phase 1,2_BED_FLAT,15000000.0,year_assumed,291.6,5,5,5
+rentals,LAGOS,Lekki Phase 2,2_BED_FLAT,1900000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Magodo,2_BED_FLAT,5600000.0,year_assumed,11.8,5,5,5
+rentals,LAGOS,Maryland,2_BED_FLAT,8000000.0,year_assumed,7.0,5,5,5
+rentals,LAGOS,Mobil Road,2_BED_FLAT,4000000.0,year_assumed,9.0,5,5,5
+rentals,LAGOS,Monastery Road,2_BED_FLAT,3500000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Nicon Town,2_BED_FLAT,14000000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Ogba,2_BED_FLAT,3350000.0,year_assumed,7.6,5,5,5
+rentals,LAGOS,Ogombo,2_BED_FLAT,2750000.0,year_assumed,6.0,5,5,5
+rentals,LAGOS,Ogudu,2_BED_FLAT,4000000.0,year_assumed,13.2,5,5,5
+rentals,LAGOS,Ojo,2_BED_FLAT,1850000.0,year_assumed,5.6,5,5,5
+rentals,LAGOS,Okun Ajah,2_BED_FLAT,1500000.0,year_assumed,4.4,5,5,5
+rentals,LAGOS,Ologolo,2_BED_FLAT,7000000.0,year_assumed,55.6,5,5,5
+rentals,LAGOS,Omole Phase 2,2_BED_FLAT,7000000.0,year_assumed,10.0,5,5,5
+rentals,LAGOS,Orchid,2_BED_FLAT,3610000.0,year_assumed,42.6,5,5,5
+rentals,LAGOS,Oregun,2_BED_FLAT,4500000.0,year_assumed,3.6,5,5,5
+rentals,LAGOS,Osapa,2_BED_FLAT,6000000.0,year_assumed,13.4,5,5,5
+rentals,LAGOS,Osapa London,2_BED_FLAT,6000000.0,year_assumed,15.0,5,5,5
+rentals,LAGOS,Sangotedo,2_BED_FLAT,3480000.0,year_assumed,55.6,5,5,5
+rentals,LAGOS,Seaside Estate,2_BED_FLAT,2700000.0,year_assumed,6.6,5,5,5
+rentals,LAGOS,Shomolu,2_BED_FLAT,3350000.0,year_assumed,17.2,5,5,5
+rentals,LAGOS,Surulere,2_BED_FLAT,4000000.0,year_assumed,24.2,5,5,5
+rentals,LAGOS,Thomas Estate,2_BED_FLAT,3700000.0,year_assumed,4.2,5,5,5
+rentals,LAGOS,Unity Estate,2_BED_FLAT,1560000.0,year_assumed,7.8,5,5,5
+rentals,LAGOS,Victoria Garden City,2_BED_FLAT,5000000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Victoria Island,2_BED_FLAT,20000000.0,year_assumed,103.8,5,5,5
+rentals,LAGOS,Yaba,2_BED_FLAT,3900000.0,year_assumed,28.4,5,5,5
+rentals,LAGOS,Abijo,3_BED_FLAT,3600000.0,year_assumed,6.2,5,5,5
+rentals,LAGOS,Abraham Adesanya,3_BED_FLAT,7000000.0,year_assumed,17.4,5,5,5
+rentals,LAGOS,Agege,3_BED_FLAT,3500000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Ago Palace,3_BED_FLAT,4050000.0,year_assumed,6.8,5,5,5
+rentals,LAGOS,Agungi,3_BED_FLAT,7000000.0,year_assumed,8.4,5,5,5
+rentals,LAGOS,Ajah,3_BED_FLAT,5500000.0,year_assumed,21.0,5,5,5
+rentals,LAGOS,Alapere,3_BED_FLAT,3800000.0,year_assumed,4.6,5,5,5
+rentals,LAGOS,Allen Avenue,3_BED_FLAT,15000000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Badore,3_BED_FLAT,3500000.0,year_assumed,13.0,5,5,5
+rentals,LAGOS,Banana Island,3_BED_FLAT,40000000.0,year_assumed,80.2,5,5,5
+rentals,LAGOS,Berger,3_BED_FLAT,5000000.0,year_assumed,6.0,5,5,5
+rentals,LAGOS,Chevy View Estate,3_BED_FLAT,8000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Eko Atlantic,3_BED_FLAT,65000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Elegushi,3_BED_FLAT,14000000.0,year_assumed,27.4,5,5,5
+rentals,LAGOS,Gbagada,3_BED_FLAT,6000000.0,year_assumed,37.6,5,5,5
+rentals,LAGOS,Ibeju-Lekki,3_BED_FLAT,2500000.0,year_assumed,11.4,5,5,5
+rentals,LAGOS,Igbo Efon,3_BED_FLAT,8500000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Ikate,3_BED_FLAT,15000000.0,year_assumed,35.4,5,5,5
+rentals,LAGOS,Ikeja,3_BED_FLAT,11000000.0,year_assumed,12.0,5,5,5
+rentals,LAGOS,Ikeja GRA,3_BED_FLAT,28800000.0,year_assumed,23.8,5,5,5
+rentals,LAGOS,Ikorodu,3_BED_FLAT,2800000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Ikota,3_BED_FLAT,6000000.0,year_assumed,17.0,5,5,5
+rentals,LAGOS,Ikotun,3_BED_FLAT,2500000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Ikoyi,3_BED_FLAT,36600000.0,year_assumed,250.2,5,5,5
+rentals,LAGOS,Ilaje,3_BED_FLAT,4500000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Isheri North,3_BED_FLAT,4500000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Isolo,3_BED_FLAT,5000000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Lekki,3_BED_FLAT,10000000.0,year_assumed,89.2,5,5,5
+rentals,LAGOS,Lekki Conservation,3_BED_FLAT,7500000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Lekki Phase 1,3_BED_FLAT,20000000.0,year_assumed,271.8,5,5,5
+rentals,LAGOS,Magodo,3_BED_FLAT,8000000.0,year_assumed,7.0,5,5,5
+rentals,LAGOS,Maryland,3_BED_FLAT,9700000.0,year_assumed,9.6,5,5,5
+rentals,LAGOS,Mobil Road,3_BED_FLAT,4300000.0,year_assumed,3.6,5,5,5
+rentals,LAGOS,Monastery Road,3_BED_FLAT,4500000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Ogba,3_BED_FLAT,5500000.0,year_assumed,8.0,5,5,5
+rentals,LAGOS,Ogudu,3_BED_FLAT,4000000.0,year_assumed,8.0,5,5,5
+rentals,LAGOS,Ojo,3_BED_FLAT,3750000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Ologolo,3_BED_FLAT,10000000.0,year_assumed,20.2,5,5,5
+rentals,LAGOS,Oral Estate,3_BED_FLAT,7200000.0,year_assumed,4.6,5,5,5
+rentals,LAGOS,Orchid,3_BED_FLAT,7450000.0,year_assumed,7.2,5,5,5
+rentals,LAGOS,Oregun,3_BED_FLAT,5500000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Osapa,3_BED_FLAT,10800000.0,year_assumed,20.6,5,5,5
+rentals,LAGOS,Osapa London,3_BED_FLAT,8150000.0,year_assumed,18.2,5,5,5
+rentals,LAGOS,Sangotedo,3_BED_FLAT,5000000.0,year_assumed,28.4,5,5,5
+rentals,LAGOS,Shomolu,3_BED_FLAT,1290000.0,year_assumed,10.8,5,5,5
+rentals,LAGOS,Surulere,3_BED_FLAT,7500000.0,year_assumed,24.0,5,5,5
+rentals,LAGOS,Thomas Estate,3_BED_FLAT,4000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Victoria Island,3_BED_FLAT,28000000.0,year_assumed,179.4,5,5,5
+rentals,LAGOS,Yaba,3_BED_FLAT,5500000.0,year_assumed,18.0,5,5,5
+rentals,LAGOS,Abraham Adesanya,4_PLUS_BED_FLAT,8000000.0,year_assumed,5.8,5,5,5
+rentals,LAGOS,Ado Road,4_PLUS_BED_FLAT,3000000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Agungi,4_PLUS_BED_FLAT,4300000.0,year_assumed,3.4,5,5,5
+rentals,LAGOS,Badore,4_PLUS_BED_FLAT,1500000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Banana Island,4_PLUS_BED_FLAT,60000000.0,year_assumed,57.2,5,5,5
+rentals,LAGOS,Elegushi,4_PLUS_BED_FLAT,14300000.0,year_assumed,5.6,5,5,5
+rentals,LAGOS,Ikate,4_PLUS_BED_FLAT,16000000.0,year_assumed,18.8,5,5,5
+rentals,LAGOS,Ikeja,4_PLUS_BED_FLAT,22500000.0,year_assumed,6.0,5,5,5
+rentals,LAGOS,Ikeja GRA,4_PLUS_BED_FLAT,35000000.0,year_assumed,5.8,5,5,5
+rentals,LAGOS,Ikota,4_PLUS_BED_FLAT,10000000.0,year_assumed,8.6,5,5,5
+rentals,LAGOS,Ikoyi,4_PLUS_BED_FLAT,57000000.0,year_assumed,64.4,5,5,5
+rentals,LAGOS,Ilupeju,4_PLUS_BED_FLAT,1200000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Lekki,4_PLUS_BED_FLAT,13900000.0,year_assumed,22.4,5,5,5
+rentals,LAGOS,Lekki Phase 1,4_PLUS_BED_FLAT,29500000.0,year_assumed,43.8,5,5,5
+rentals,LAGOS,Maryland,4_PLUS_BED_FLAT,25000000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Ologolo,4_PLUS_BED_FLAT,13500000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Orchid,4_PLUS_BED_FLAT,14000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Osapa London,4_PLUS_BED_FLAT,15000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Seaside Estate,4_PLUS_BED_FLAT,2000000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Surulere,4_PLUS_BED_FLAT,1500000.0,year_assumed,5.6,5,5,5
+rentals,LAGOS,Victoria Island,4_PLUS_BED_FLAT,50040000.0,year_assumed,51.2,5,5,5
+rentals,LAGOS,Yaba,4_PLUS_BED_FLAT,2750000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Ikoyi,BLOCK_OF_FLATS,250000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Abraham Adesanya,BUNGALOW,4250000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Ogba,BUNGALOW,200000000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Ikeja,COMMERCIAL_HOSPITALITY,150000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Ikeja,COMMERCIAL_INDUSTRIAL,50000.0,year_assumed,6.4,5,5,5
+rentals,LAGOS,Oregun,COMMERCIAL_INDUSTRIAL,2532500.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Oshodi,COMMERCIAL_INDUSTRIAL,1550000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Surulere,COMMERCIAL_INDUSTRIAL,52500.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Abraham Adesanya,COMMERCIAL_OFFICE_RETAIL,1700000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Allen Avenue,COMMERCIAL_OFFICE_RETAIL,20000000.0,year_assumed,4.2,5,5,5
+rentals,LAGOS,Gbagada,COMMERCIAL_OFFICE_RETAIL,1400000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Ikeja,COMMERCIAL_OFFICE_RETAIL,3550000.0,year_assumed,18.4,5,5,5
+rentals,LAGOS,Ikeja GRA,COMMERCIAL_OFFICE_RETAIL,51210000.0,year_assumed,3.6,5,5,5
+rentals,LAGOS,Ikota,COMMERCIAL_OFFICE_RETAIL,1600000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Ikoyi,COMMERCIAL_OFFICE_RETAIL,33000000.0,year_assumed,18.4,5,5,5
+rentals,LAGOS,Lekki,COMMERCIAL_OFFICE_RETAIL,13000000.0,year_assumed,8.0,5,5,5
+rentals,LAGOS,Lekki Phase 1,COMMERCIAL_OFFICE_RETAIL,10000000.0,year_assumed,59.8,5,5,5
+rentals,LAGOS,Magodo,COMMERCIAL_OFFICE_RETAIL,50000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Maryland,COMMERCIAL_OFFICE_RETAIL,15400000.0,year_assumed,3.4,5,5,5
+rentals,LAGOS,Ogba,COMMERCIAL_OFFICE_RETAIL,2500000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Oregun,COMMERCIAL_OFFICE_RETAIL,30000000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Sangotedo,COMMERCIAL_OFFICE_RETAIL,4400000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Surulere,COMMERCIAL_OFFICE_RETAIL,3000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Victoria Island,COMMERCIAL_OFFICE_RETAIL,4025000.0,year_assumed,66.0,5,5,5
+rentals,LAGOS,Yaba,COMMERCIAL_OFFICE_RETAIL,9600000.0,year_assumed,15.8,5,5,5
+rentals,LAGOS,Abraham Adesanya,DETACHED_HOUSE,8750000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Agungi,DETACHED_HOUSE,13000000.0,year_assumed,6.0,5,5,5
+rentals,LAGOS,Ajah,DETACHED_HOUSE,10000000.0,year_assumed,12.0,5,5,5
+rentals,LAGOS,Badore,DETACHED_HOUSE,7600000.0,year_assumed,4.6,5,5,5
+rentals,LAGOS,Banana Island,DETACHED_HOUSE,125000000.0,year_assumed,42.6,5,5,5
+rentals,LAGOS,Elegushi,DETACHED_HOUSE,25000000.0,year_assumed,10.4,5,5,5
+rentals,LAGOS,Gbagada,DETACHED_HOUSE,18000000.0,year_assumed,7.0,5,5,5
+rentals,LAGOS,Ibeju-Lekki,DETACHED_HOUSE,6000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Idado,DETACHED_HOUSE,15600000.0,year_assumed,4.6,5,5,5
+rentals,LAGOS,Ikate,DETACHED_HOUSE,28500000.0,year_assumed,16.0,5,5,5
+rentals,LAGOS,Ikeja,DETACHED_HOUSE,30000000.0,year_assumed,13.0,5,5,5
+rentals,LAGOS,Ikeja GRA,DETACHED_HOUSE,40000000.0,year_assumed,15.8,5,5,5
+rentals,LAGOS,Ikota,DETACHED_HOUSE,15000000.0,year_assumed,25.6,5,5,5
+rentals,LAGOS,Ikoyi,DETACHED_HOUSE,70000000.0,year_assumed,68.6,5,5,5
+rentals,LAGOS,Lekki,DETACHED_HOUSE,16200000.0,year_assumed,83.4,5,5,5
+rentals,LAGOS,Lekki Phase 1,DETACHED_HOUSE,40000000.0,year_assumed,94.4,5,5,5
+rentals,LAGOS,Magodo,DETACHED_HOUSE,15000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Maryland,DETACHED_HOUSE,15000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Ogudu,DETACHED_HOUSE,16000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Okun Ajah,DETACHED_HOUSE,3000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Ologolo,DETACHED_HOUSE,20000000.0,year_assumed,9.0,5,5,5
+rentals,LAGOS,Omole Phase 1,DETACHED_HOUSE,23500000.0,year_assumed,6.0,5,5,5
+rentals,LAGOS,Omole Phase 2,DETACHED_HOUSE,23000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Oral Estate,DETACHED_HOUSE,13500000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Orchid,DETACHED_HOUSE,15000000.0,year_assumed,25.0,5,5,5
+rentals,LAGOS,Osapa,DETACHED_HOUSE,18200000.0,year_assumed,13.0,5,5,5
+rentals,LAGOS,Osapa London,DETACHED_HOUSE,24000000.0,year_assumed,13.4,5,5,5
+rentals,LAGOS,Peninsula Estate,DETACHED_HOUSE,9000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Sangotedo,DETACHED_HOUSE,7100000.0,year_assumed,12.8,5,5,5
+rentals,LAGOS,Thomas Estate,DETACHED_HOUSE,10000000.0,year_assumed,5.6,5,5,5
+rentals,LAGOS,Victoria Island,DETACHED_HOUSE,95000000.0,year_assumed,45.2,5,5,5
+rentals,LAGOS,Ikoyi,LAND_COMMERCIAL,230000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Lekki Phase 1,LAND_COMMERCIAL,58400000.0,year_assumed,6.6,5,5,5
+rentals,LAGOS,Victoria Island,LAND_COMMERCIAL,250000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Allen Avenue,LAND_RESIDENTIAL,4000000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Ikeja,LAND_RESIDENTIAL,1000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Ikoyi,LAND_RESIDENTIAL,125000000.0,year_assumed,6.0,5,5,5
+rentals,LAGOS,Ilupeju,LAND_RESIDENTIAL,30000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Lekki,LAND_RESIDENTIAL,40000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Lekki Phase 1,LAND_RESIDENTIAL,114000000.0,year_assumed,9.6,5,5,5
+rentals,LAGOS,Victoria Island,LAND_RESIDENTIAL,29000000.0,year_assumed,8.4,5,5,5
+rentals,LAGOS,Ikota,OTHER,2900000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Lekki Phase 1,OTHER,1700000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Orchid,OTHER,2000000.0,year_assumed,9.0,5,5,5
+rentals,LAGOS,Abraham Adesanya,SEMI_DETACHED_HOUSE,7600000.0,year_assumed,7.8,5,5,5
+rentals,LAGOS,Agungi,SEMI_DETACHED_HOUSE,10400000.0,year_assumed,4.6,5,5,5
+rentals,LAGOS,Ajah,SEMI_DETACHED_HOUSE,9000000.0,year_assumed,14.6,5,5,5
+rentals,LAGOS,Banana Island,SEMI_DETACHED_HOUSE,75000000.0,year_assumed,20.6,5,5,5
+rentals,LAGOS,Elegushi,SEMI_DETACHED_HOUSE,39000000.0,year_assumed,3.6,5,5,5
+rentals,LAGOS,Gbagada,SEMI_DETACHED_HOUSE,16000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Ikate,SEMI_DETACHED_HOUSE,23000000.0,year_assumed,13.0,5,5,5
+rentals,LAGOS,Ikeja,SEMI_DETACHED_HOUSE,15000000.0,year_assumed,3.4,5,5,5
+rentals,LAGOS,Ikeja GRA,SEMI_DETACHED_HOUSE,27500000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Ikota,SEMI_DETACHED_HOUSE,11000000.0,year_assumed,30.4,5,5,5
+rentals,LAGOS,Ikoyi,SEMI_DETACHED_HOUSE,55000000.0,year_assumed,31.0,5,5,5
+rentals,LAGOS,Lekki,SEMI_DETACHED_HOUSE,13000000.0,year_assumed,66.8,5,5,5
+rentals,LAGOS,Lekki Conservation,SEMI_DETACHED_HOUSE,12500000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Lekki Phase 1,SEMI_DETACHED_HOUSE,34000000.0,year_assumed,59.8,5,5,5
+rentals,LAGOS,Lekki Phase 2,SEMI_DETACHED_HOUSE,9300000.0,year_assumed,4.4,5,5,5
+rentals,LAGOS,Magodo,SEMI_DETACHED_HOUSE,14400000.0,year_assumed,10.4,5,5,5
+rentals,LAGOS,Maryland,SEMI_DETACHED_HOUSE,28000000.0,year_assumed,3.8,5,5,5
+rentals,LAGOS,Ogba,SEMI_DETACHED_HOUSE,10000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Ogudu,SEMI_DETACHED_HOUSE,18000000.0,year_assumed,6.4,5,5,5
+rentals,LAGOS,Ologolo,SEMI_DETACHED_HOUSE,10600000.0,year_assumed,9.6,5,5,5
+rentals,LAGOS,Omole Phase 2,SEMI_DETACHED_HOUSE,12250000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Oral Estate,SEMI_DETACHED_HOUSE,11000000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Orchid,SEMI_DETACHED_HOUSE,11550000.0,year_assumed,31.0,5,5,5
+rentals,LAGOS,Osapa,SEMI_DETACHED_HOUSE,15000000.0,year_assumed,13.0,5,5,5
+rentals,LAGOS,Osapa London,SEMI_DETACHED_HOUSE,10200000.0,year_assumed,10.4,5,5,5
+rentals,LAGOS,Sangotedo,SEMI_DETACHED_HOUSE,8000000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Victoria Garden City,SEMI_DETACHED_HOUSE,11600000.0,year_assumed,3.4,5,5,5
+rentals,LAGOS,Victoria Island,SEMI_DETACHED_HOUSE,35000000.0,year_assumed,17.0,5,5,5
+rentals,LAGOS,Abraham Adesanya,TERRACED_HOUSE,7500000.0,year_assumed,17.0,5,5,5
+rentals,LAGOS,Agungi,TERRACED_HOUSE,9000000.0,year_assumed,6.6,5,5,5
+rentals,LAGOS,Ajah,TERRACED_HOUSE,7200000.0,year_assumed,16.6,5,5,5
+rentals,LAGOS,Amuwo Odofin,TERRACED_HOUSE,12000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Badore,TERRACED_HOUSE,5500000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Banana Island,TERRACED_HOUSE,59900000.0,year_assumed,52.4,5,5,5
+rentals,LAGOS,Elegushi,TERRACED_HOUSE,15000000.0,year_assumed,22.8,5,5,5
+rentals,LAGOS,Gbagada,TERRACED_HOUSE,13000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Ibeju-Lekki,TERRACED_HOUSE,6000000.0,year_assumed,5.0,5,5,5
+rentals,LAGOS,Ikate,TERRACED_HOUSE,15000000.0,year_assumed,34.0,5,5,5
+rentals,LAGOS,Ikeja,TERRACED_HOUSE,25000000.0,year_assumed,9.6,5,5,5
+rentals,LAGOS,Ikeja GRA,TERRACED_HOUSE,32000000.0,year_assumed,15.8,5,5,5
+rentals,LAGOS,Ikota,TERRACED_HOUSE,7750000.0,year_assumed,52.8,5,5,5
+rentals,LAGOS,Ikoyi,TERRACED_HOUSE,50000000.0,year_assumed,61.8,5,5,5
+rentals,LAGOS,Ilasan,TERRACED_HOUSE,10600000.0,year_assumed,7.6,5,5,5
+rentals,LAGOS,Lekki,TERRACED_HOUSE,10000000.0,year_assumed,72.8,5,5,5
+rentals,LAGOS,Lekki Phase 1,TERRACED_HOUSE,25000000.0,year_assumed,104.6,5,5,5
+rentals,LAGOS,Lekki Phase 2,TERRACED_HOUSE,10600000.0,year_assumed,7.2,5,5,5
+rentals,LAGOS,Magodo,TERRACED_HOUSE,13500000.0,year_assumed,6.0,5,5,5
+rentals,LAGOS,Maryland,TERRACED_HOUSE,25000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Mobil Road,TERRACED_HOUSE,8000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Ogba,TERRACED_HOUSE,12350000.0,year_assumed,3.6,5,5,5
+rentals,LAGOS,Ogudu,TERRACED_HOUSE,18500000.0,year_assumed,6.0,5,5,5
+rentals,LAGOS,Ologolo,TERRACED_HOUSE,11600000.0,year_assumed,24.2,5,5,5
+rentals,LAGOS,Omole Phase 1,TERRACED_HOUSE,15000000.0,year_assumed,3.0,5,5,5
+rentals,LAGOS,Oral Estate,TERRACED_HOUSE,9750000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Orchid,TERRACED_HOUSE,9000000.0,year_assumed,54.0,5,5,5
+rentals,LAGOS,Osapa,TERRACED_HOUSE,13000000.0,year_assumed,8.2,5,5,5
+rentals,LAGOS,Osapa London,TERRACED_HOUSE,12300000.0,year_assumed,4.0,5,5,5
+rentals,LAGOS,Sangotedo,TERRACED_HOUSE,6000000.0,year_assumed,21.0,5,5,5
+rentals,LAGOS,Victoria Garden City,TERRACED_HOUSE,9400000.0,year_assumed,7.4,5,5,5
+rentals,LAGOS,Victoria Island,TERRACED_HOUSE,35000000.0,year_assumed,47.0,5,5,5
+rentals,OGUN,Obafemi Owode,1_BED_FLAT,250000.0,year_assumed,3.0,5,5,5
+rentals,OGUN,Obafemi Owode,3_BED_FLAT,1680000.0,year_assumed,3.8,5,5,5
+rentals,PH,Port Harcourt,2_BED_FLAT,2000000.0,year_assumed,3.0,5,5,5
+rentals,PH,Port Harcourt,DETACHED_HOUSE,35000000.0,year_assumed,3.0,5,5,5

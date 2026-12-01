@@ -1,0 +1,21 @@
+{
+  "month": "2026-11",
+  "period": "1mo",
+  "type": "all",
+  "issue_number": 7,
+  "published_date": "December 1, 2026",
+  "published_date_iso": "2026-12-01",
+  "num_cities": 10,
+  "unique_neighbourhoods": 327,
+  "peak_active_listings": 18718,
+  "pdf_filename": "nigerian-residential-real-estate-market-report-2026-11.pdf",
+  "metrics_sha256": "28d9aa34fd296c482925063542de51544542c761684c31d6ec1ce24b77ba425c",
+  "narrative_sha256": "e41282383edf4bf8da27b06fc5a28f4ae2240f5f242e8908e31e16e9027c7024",
+  "source_csv_sha256": "82a0b5b83ccbdcd801aac798a13d73df336401ba1d47105903763b4bad4acd7a",
+  "weekly_window": {
+    "start": "2026-11-02",
+    "end": "2026-12-06"
+  },
+  "source_exported_at": "2026-12-01T14:29:26.703107+00:00",
+  "latest_source_observation": "2026-11-29T18:11:53.007726+00:00"
+}
