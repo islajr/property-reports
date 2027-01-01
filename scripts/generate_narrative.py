@@ -190,7 +190,7 @@ def main() -> None:
 
     api_key = os.getenv("GEMINI_API_KEY")
     use_placeholder = args.placeholder
-    model_name = os.getenv("GEMINI_MODEL", "gemini-3.5-flash")
+    model_name = os.getenv("GEMINI_MODEL", "gemini-3.6-flash")
 
     if out_path.exists() and not args.force:
         with open(out_path) as f:
